@@ -35,8 +35,10 @@ festgehalten. Die Kennungen dienen der späteren Zuordnung bei Entwurf und Bewer
 \section{Parameterbeschreibung der Klangerzeuger}
 \label{sec:parameterbeschreibung}
 
-In diesem Kapitel werden tabellarisch alle Parameter der drei Klangerzeuger aufgelistet,
+In diesem Kapitel werden alle drei Klangerzeuger im Aufbau beschrieben und 
+alle Parameter tabellarisch aufgelistet,
 die klangliche Wirkung beschrieben und der Einstellbereich angegeben.
+Die drei Klangerzeuger sind von Moritz Klein inspiriert.
 
 % Die folgenden Tabellen sind Arbeitsvorlagen. Namen und Bereiche erst
 % nach Abgleich mit den jeweiligen Schaltplaenen festlegen.
@@ -45,7 +47,42 @@ die klangliche Wirkung beschrieben und der Einstellbereich angegeben.
 \subsection{FM Drum}
 \label{subsec:fm-drum-parameter}
 
-4 modi durch schalter selektierbar
+Die Idee FM Drum ist es eine Kick Drum im Stil der TR-909 mit Frequenzmodulation zu kombinieren, 
+um eine große Variation an Perkussionselemente abzudecken.
+
+Im Kern besteht die Schaltung aus einem Hauptoszillator und einem weiteren, 
+der den Hauptoszillator in der Frequenz modulieren kann.
+Beide Oszillatoren generieren je eine Dreiecks- und Rechteckwelle. 
+Das Dreieckssignal vom Hauptoszillator wird zudem noch mit einer Schaltung in ein Sinussignal umgewandelt.
+
+Um eine Kick Drum zu synthetisieren wird das Sinussignal benötigt. 
+Dies wird über ein VCA mit einer Hüllkurve in der Lautstärke moduliert. 
+Die Hüllkurve besitzt eine sehr kurze Anstiegszeit und eine variable einstellbare Abklingzeit.
+Da beim Schlagen einer Trommel sich das Fell beim Schlag spannt 
+und dadurch kurzzeitig ein höherer Ton entsteht, wird in der Schaltung eine weitere Hüllkurve generiert,
+die dieses Verhalten simulieren soll.
+Auch diese besitzt eine sehr kurze Anstiegszeit und eine variable einstellbare Abklingzeit. 
+Zudem kann mittels eines weiteren VCAs eingestellt werden, 
+wie stark diese Hüllkurve die Tonhöhe von der Kick Drum beeinflusst. 
+Ein weiter wichtiger Parameter einer Kick Drum ist eine gewisse Verzerrung des Sinussignals
+in Richtung Rechteckwelle, dass Obertöne hinzufügt und für einen aggressiveren Klang sorgt.
+In seiner Schaltung wird dies über eine nicht einstellbare Hüllkurve realisiert.
+Dies wurde angepasst, sodass es möglich ist die Verzerrung zu jedem Zeitpunkt variabel 
+zwischen Sinus und Rechtecksignal zu verändern.
+
+Über einen Schalter ist es möglich die Frequenzmodulation einzuschalten. 
+Dadurch erhält entstehen metallische Glocken- und Gongklänge.
+
+In einem weiteren Teil der Schaltung werden die Rechtecksignale beider Oszillatoren mittels 
+Ringmodulation multipliziert. Dadurch lassen sich metallische Klänge von einem Schlagzeugbecken synthetisieren.
+Mittels eines weiteren Schalters ist es möglich zwischen
+dem Sinussignal (Kick Drum) und den Ringmodulierten Rechtecksignalen (Schlagzeugbecken) hin und her zuschalten. 
+
+Wenn bei den Klängen der Schlagzeugbecken zusätzlich die Frequenzmodulation aktiviert wird,
+entstehen komplexere metallische Klänge.
+
+Alle Parameter der FM Drum werden in folgender Tabelle veranschaulicht.
+
 
 \begin{table}[H]
   \centering
@@ -62,16 +99,24 @@ die klangliche Wirkung beschrieben und der Einstellbereich angegeben.
     FM Pitch & ändert die Frequenz für Frequenzmodulation  & \qtyrange{3}{100}{\hertz}  \\  
     \bottomrule
   \end{tabularx}
-  \caption{Parameter der FM Drum (Arbeitsvorlage)}
+  \caption{Parameter der FM Drum}
   \label{tab:parameter-fm-drum}
 \end{table}
 
-% Hier anschliessend in einem kurzen Absatz erklaeren, wie sich die
-% wesentlichen Parameter klanglich auswirken; keine Messwerte erfinden.
+
 
 \subsection{Hi-Hat}
 \label{subsec:hi-hat-parameter}
 
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=0.65\textwidth]{images/HiHat.PNG}
+  \caption{Aufbau der Hi-Hat}
+  \label{fig:aufbau-hihat}
+\end{figure}
+
+Der Verweis auf Abbildung~\ref{fig:aufbau-hihat} wird automatisch
+nummeriert. Die Bildunterschrift steht unter dem Bild.
 
 \begin{table}[H]
   \centering
@@ -90,9 +135,18 @@ die klangliche Wirkung beschrieben und der Einstellbereich angegeben.
   \label{tab:parameter-hi-hat}
 \end{table}
 
-\subsection{Snare Drum}
+\subsection{Snaredrum}
 \label{subsec:snare-drum-parameter}
 
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=0.65\textwidth]{images/Snaredrum.PNG}
+  \caption{Aufbau der Snaredrum}
+  \label{fig:aufbau-Snaredrum}
+\end{figure}
+
+Der Verweis auf Abbildung~\ref{fig:beispiel-huellkurve} wird automatisch
+nummeriert. Die Bildunterschrift steht unter dem Bild.
 
 \begin{table}[H]
   \centering
