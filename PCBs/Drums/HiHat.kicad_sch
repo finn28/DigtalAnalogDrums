@@ -4,6 +4,12 @@
 	(generator_version "10.0")
 	(uuid "19a8e00e-a7cc-4756-9b20-f10f16a7fc72")
 	(paper "A4")
+	(title_block
+		(title "Analoge Hi-Hat Schaltung")
+		(date "2026-11-29")
+		(rev "Rev 1")
+		(company "Bachelorarbeit Finn Steinke")
+	)
 	(lib_symbols
 		(symbol "4xxx:40106"
 			(pin_names
@@ -4697,19 +4703,19 @@
 		(uuid "141b599d-5e4c-4401-8ba5-33b036fb0153")
 	)
 	(junction
-		(at 234.95 147.32)
+		(at 236.22 144.018)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "15c5fe8f-0e45-4189-8f66-9542a895834b")
 	)
 	(junction
-		(at 200.66 162.56)
+		(at 201.93 159.258)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "1bf50c83-b194-4cb8-98b1-40534e8bdfcf")
 	)
 	(junction
-		(at 223.52 147.32)
+		(at 224.79 144.018)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "1cf23b49-0816-42b6-9b50-1802877b6175")
@@ -4727,13 +4733,13 @@
 		(uuid "210a4eca-5dff-41d9-a37e-4455f5b55327")
 	)
 	(junction
-		(at 234.95 162.56)
+		(at 236.22 159.258)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "23b81225-8bb5-443b-ac68-cf099d71d2bb")
 	)
 	(junction
-		(at 200.66 147.32)
+		(at 201.93 144.018)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "24d9872d-64ea-45a2-a41a-59c3c0aff1a9")
@@ -4745,7 +4751,7 @@
 		(uuid "2c4c7728-313f-4f8a-8dc9-3dae43e26155")
 	)
 	(junction
-		(at 248.92 162.56)
+		(at 250.19 159.258)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "2ff7667d-f8af-4625-bf6c-97a9359fc023")
@@ -4757,25 +4763,25 @@
 		(uuid "3131397a-8300-4867-a6c3-74f36969267b")
 	)
 	(junction
-		(at 223.52 154.94)
+		(at 224.79 151.638)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "343a9f00-1aba-40b2-993c-6f75438ada4e")
 	)
 	(junction
-		(at 234.95 154.94)
+		(at 236.22 151.638)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "36c22b4d-7e8a-41c5-b3e9-bf2fd65022c7")
 	)
 	(junction
-		(at 260.35 154.94)
+		(at 261.62 151.638)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "38ca9bb5-2fca-4276-9523-0b56ed6b05cd")
 	)
 	(junction
-		(at 248.92 154.94)
+		(at 250.19 151.638)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "395125a4-c141-4f3b-b183-333bad17afa6")
@@ -4841,7 +4847,7 @@
 		(uuid "6325a72e-8395-4918-92c3-b89896487e01")
 	)
 	(junction
-		(at 248.92 147.32)
+		(at 250.19 144.018)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "66c21f06-fbad-4823-acf9-472280e0b11b")
@@ -4859,7 +4865,7 @@
 		(uuid "6b72eef7-0e6f-43da-99ef-31bf13800084")
 	)
 	(junction
-		(at 260.35 162.56)
+		(at 261.62 159.258)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "6bb085b7-8b50-47e0-9d98-5a74f1a7e465")
@@ -4913,7 +4919,7 @@
 		(uuid "8c9b2bad-0404-4a66-90a8-3aa181864e9c")
 	)
 	(junction
-		(at 260.35 147.32)
+		(at 261.62 144.018)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "9147bc50-bcf5-499e-9a94-a80d8274d854")
@@ -4991,7 +4997,7 @@
 		(uuid "b93be0f9-c95f-41c0-8191-6619a9049a96")
 	)
 	(junction
-		(at 213.36 147.32)
+		(at 214.63 144.018)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "bbe1af28-2c52-44fc-8948-4e3f899808db")
@@ -5045,13 +5051,13 @@
 		(uuid "d79b972e-e65c-4c47-8f80-c3cd336a4a93")
 	)
 	(junction
-		(at 223.52 162.56)
+		(at 224.79 159.258)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "dea098cc-0ab7-4ae8-a728-0c4a96ce4d62")
 	)
 	(junction
-		(at 213.36 162.56)
+		(at 214.63 159.258)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "e265eeb9-7ecf-4f7d-bcc6-96e07018b8c9")
@@ -5112,7 +5118,7 @@
 	)
 	(wire
 		(pts
-			(xy 193.04 135.89) (xy 193.04 144.78)
+			(xy 193.04 135.89) (xy 193.04 139.192)
 		)
 		(stroke
 			(width 0)
@@ -5192,7 +5198,7 @@
 	)
 	(wire
 		(pts
-			(xy 194.31 162.56) (xy 200.66 162.56)
+			(xy 195.58 159.258) (xy 201.93 159.258)
 		)
 		(stroke
 			(width 0)
@@ -5202,7 +5208,7 @@
 	)
 	(wire
 		(pts
-			(xy 194.31 147.32) (xy 200.66 147.32)
+			(xy 195.58 144.018) (xy 201.93 144.018)
 		)
 		(stroke
 			(width 0)
@@ -5282,7 +5288,7 @@
 	)
 	(wire
 		(pts
-			(xy 270.51 154.94) (xy 260.35 154.94)
+			(xy 271.78 151.638) (xy 261.62 151.638)
 		)
 		(stroke
 			(width 0)
@@ -5452,7 +5458,7 @@
 	)
 	(wire
 		(pts
-			(xy 234.95 154.94) (xy 248.92 154.94)
+			(xy 236.22 151.638) (xy 250.19 151.638)
 		)
 		(stroke
 			(width 0)
@@ -5512,7 +5518,7 @@
 	)
 	(wire
 		(pts
-			(xy 223.52 162.56) (xy 234.95 162.56)
+			(xy 224.79 159.258) (xy 236.22 159.258)
 		)
 		(stroke
 			(width 0)
@@ -5672,7 +5678,7 @@
 	)
 	(wire
 		(pts
-			(xy 234.95 162.56) (xy 248.92 162.56)
+			(xy 236.22 159.258) (xy 250.19 159.258)
 		)
 		(stroke
 			(width 0)
@@ -5742,7 +5748,7 @@
 	)
 	(wire
 		(pts
-			(xy 223.52 154.94) (xy 234.95 154.94)
+			(xy 224.79 151.638) (xy 236.22 151.638)
 		)
 		(stroke
 			(width 0)
@@ -5792,7 +5798,7 @@
 	)
 	(wire
 		(pts
-			(xy 223.52 147.32) (xy 234.95 147.32)
+			(xy 224.79 144.018) (xy 236.22 144.018)
 		)
 		(stroke
 			(width 0)
@@ -6282,7 +6288,7 @@
 	)
 	(wire
 		(pts
-			(xy 248.92 154.94) (xy 260.35 154.94)
+			(xy 250.19 151.638) (xy 261.62 151.638)
 		)
 		(stroke
 			(width 0)
@@ -6412,7 +6418,7 @@
 	)
 	(wire
 		(pts
-			(xy 200.66 162.56) (xy 213.36 162.56)
+			(xy 201.93 159.258) (xy 214.63 159.258)
 		)
 		(stroke
 			(width 0)
@@ -6612,7 +6618,7 @@
 	)
 	(wire
 		(pts
-			(xy 234.95 147.32) (xy 248.92 147.32)
+			(xy 236.22 144.018) (xy 250.19 144.018)
 		)
 		(stroke
 			(width 0)
@@ -6622,7 +6628,7 @@
 	)
 	(wire
 		(pts
-			(xy 200.66 147.32) (xy 213.36 147.32)
+			(xy 201.93 144.018) (xy 214.63 144.018)
 		)
 		(stroke
 			(width 0)
@@ -6672,7 +6678,7 @@
 	)
 	(wire
 		(pts
-			(xy 229.87 144.78) (xy 229.87 121.92)
+			(xy 229.87 139.192) (xy 229.87 121.92)
 		)
 		(stroke
 			(width 0)
@@ -6792,7 +6798,7 @@
 	)
 	(wire
 		(pts
-			(xy 193.04 144.78) (xy 229.87 144.78)
+			(xy 193.04 139.192) (xy 229.87 139.192)
 		)
 		(stroke
 			(width 0)
@@ -6812,7 +6818,7 @@
 	)
 	(wire
 		(pts
-			(xy 248.92 162.56) (xy 260.35 162.56)
+			(xy 250.19 159.258) (xy 261.62 159.258)
 		)
 		(stroke
 			(width 0)
@@ -6882,7 +6888,7 @@
 	)
 	(wire
 		(pts
-			(xy 213.36 147.32) (xy 223.52 147.32)
+			(xy 214.63 144.018) (xy 224.79 144.018)
 		)
 		(stroke
 			(width 0)
@@ -7012,7 +7018,7 @@
 	)
 	(wire
 		(pts
-			(xy 213.36 162.56) (xy 223.52 162.56)
+			(xy 214.63 159.258) (xy 224.79 159.258)
 		)
 		(stroke
 			(width 0)
@@ -7052,7 +7058,7 @@
 	)
 	(wire
 		(pts
-			(xy 248.92 147.32) (xy 260.35 147.32)
+			(xy 250.19 144.018) (xy 261.62 144.018)
 		)
 		(stroke
 			(width 0)
@@ -7138,7 +7144,7 @@
 	)
 	(symbol
 		(lib_id "power:-12V")
-		(at 260.35 162.56 180)
+		(at 261.62 159.258 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7149,7 +7155,7 @@
 		(fields_autoplaced yes)
 		(uuid "01d026c2-4aff-4649-962a-196d2b777827")
 		(property "Reference" "#PWR0144"
-			(at 260.35 165.1 0)
+			(at 261.62 161.798 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7160,7 +7166,7 @@
 			)
 		)
 		(property "Value" "-12V"
-			(at 260.35 167.64 0)
+			(at 261.62 164.338 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7170,7 +7176,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 260.35 162.56 0)
+			(at 261.62 159.258 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7181,7 +7187,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 260.35 162.56 0)
+			(at 261.62 159.258 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7192,7 +7198,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 260.35 162.56 0)
+			(at 261.62 159.258 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7215,7 +7221,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 270.51 154.94 90)
+		(at 271.78 151.638 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7226,7 +7232,7 @@
 		(fields_autoplaced yes)
 		(uuid "022348c1-bd26-40f8-acc2-72a4c6f74116")
 		(property "Reference" "#PWR0143"
-			(at 276.86 154.94 0)
+			(at 278.13 151.638 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7237,7 +7243,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 274.32 154.9399 90)
+			(at 275.59 151.6379 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7248,7 +7254,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 270.51 154.94 0)
+			(at 271.78 151.638 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7259,7 +7265,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 270.51 154.94 0)
+			(at 271.78 151.638 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7270,7 +7276,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 270.51 154.94 0)
+			(at 271.78 151.638 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7700,7 +7706,7 @@
 	)
 	(symbol
 		(lib_id "Device:C_Polarized")
-		(at 260.35 158.75 0)
+		(at 261.62 155.448 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7711,7 +7717,7 @@
 		(fields_autoplaced yes)
 		(uuid "0c54ad61-f6c7-44bb-b9b5-353920b87484")
 		(property "Reference" "C77"
-			(at 264.16 156.5909 0)
+			(at 265.43 153.2889 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7722,7 +7728,7 @@
 			)
 		)
 		(property "Value" "47u"
-			(at 264.16 159.1309 0)
+			(at 265.43 155.8289 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7733,7 +7739,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:CP_Elec_5x5.9"
-			(at 261.3152 162.56 0)
+			(at 262.5852 159.258 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7744,7 +7750,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 260.35 158.75 0)
+			(at 261.62 155.448 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7755,7 +7761,7 @@
 			)
 		)
 		(property "Description" "Polarized capacitor"
-			(at 260.35 158.75 0)
+			(at 261.62 155.448 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10171,7 +10177,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 223.52 151.13 0)
+		(at 224.79 147.828 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10182,7 +10188,7 @@
 		(fields_autoplaced yes)
 		(uuid "3cd7e8cf-c0ae-43db-ad4f-99ee623ea416")
 		(property "Reference" "C69"
-			(at 227.33 149.8599 0)
+			(at 228.6 146.5579 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10193,7 +10199,7 @@
 			)
 		)
 		(property "Value" "100n"
-			(at 227.33 152.3999 0)
+			(at 228.6 149.0979 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10204,7 +10210,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric_Pad0.74x0.62mm_HandSolder"
-			(at 224.4852 154.94 0)
+			(at 225.7552 151.638 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10215,7 +10221,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 223.52 151.13 0)
+			(at 224.79 147.828 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10226,7 +10232,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 223.52 151.13 0)
+			(at 224.79 147.828 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11078,7 +11084,7 @@
 	)
 	(symbol
 		(lib_id "Amplifier_Operational:TL074")
-		(at 215.9 154.94 0)
+		(at 217.17 151.638 0)
 		(unit 5)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -11089,7 +11095,7 @@
 		(fields_autoplaced yes)
 		(uuid "4d01d3ba-a9c0-417b-8d87-5eb427425f9c")
 		(property "Reference" "U20"
-			(at 214.63 153.6699 0)
+			(at 215.9 150.3679 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11100,7 +11106,7 @@
 			)
 		)
 		(property "Value" "TL074"
-			(at 214.63 156.2099 0)
+			(at 215.9 152.9079 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11111,7 +11117,7 @@
 			)
 		)
 		(property "Footprint" "Package_SO:TSSOP-14_4.4x5mm_P0.65mm"
-			(at 214.63 152.4 0)
+			(at 215.9 149.098 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11122,7 +11128,7 @@
 			)
 		)
 		(property "Datasheet" "http://www.ti.com/lit/ds/symlink/tl071.pdf"
-			(at 217.17 149.86 0)
+			(at 218.44 146.558 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11133,7 +11139,7 @@
 			)
 		)
 		(property "Description" "Quad Low-Noise JFET-Input Operational Amplifiers, DIP-14/SOIC-14"
-			(at 215.9 154.94 0)
+			(at 217.17 151.638 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12055,7 +12061,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 223.52 158.75 0)
+		(at 224.79 155.448 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -12066,7 +12072,7 @@
 		(fields_autoplaced yes)
 		(uuid "608df5dd-6f55-487b-8a2c-ffbd21af421e")
 		(property "Reference" "C74"
-			(at 227.33 157.4799 0)
+			(at 228.6 154.1779 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12077,7 +12083,7 @@
 			)
 		)
 		(property "Value" "100n"
-			(at 227.33 160.0199 0)
+			(at 228.6 156.7179 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12088,7 +12094,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric_Pad0.74x0.62mm_HandSolder"
-			(at 224.4852 162.56 0)
+			(at 225.7552 159.258 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12099,7 +12105,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 223.52 158.75 0)
+			(at 224.79 155.448 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12110,7 +12116,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 223.52 158.75 0)
+			(at 224.79 155.448 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13665,7 +13671,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 234.95 158.75 0)
+		(at 236.22 155.448 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -13676,7 +13682,7 @@
 		(fields_autoplaced yes)
 		(uuid "7791db57-42c1-4975-b302-adc0843a3104")
 		(property "Reference" "C75"
-			(at 238.76 157.4799 0)
+			(at 240.03 154.1779 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13687,7 +13693,7 @@
 			)
 		)
 		(property "Value" "100n"
-			(at 238.76 160.0199 0)
+			(at 240.03 156.7179 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13698,7 +13704,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric_Pad0.74x0.62mm_HandSolder"
-			(at 235.9152 162.56 0)
+			(at 237.1852 159.258 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13709,7 +13715,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 234.95 158.75 0)
+			(at 236.22 155.448 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13720,7 +13726,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 234.95 158.75 0)
+			(at 236.22 155.448 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14135,7 +14141,7 @@
 	)
 	(symbol
 		(lib_id "power:+12V")
-		(at 260.35 147.32 0)
+		(at 261.62 144.018 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -14146,7 +14152,7 @@
 		(fields_autoplaced yes)
 		(uuid "81547b73-5ade-4971-af54-f77da531cc53")
 		(property "Reference" "#PWR0141"
-			(at 260.35 151.13 0)
+			(at 261.62 147.828 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14157,7 +14163,7 @@
 			)
 		)
 		(property "Value" "+12V"
-			(at 260.35 141.986 0)
+			(at 261.62 138.684 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14167,7 +14173,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 260.35 147.32 0)
+			(at 261.62 144.018 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14178,7 +14184,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 260.35 147.32 0)
+			(at 261.62 144.018 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14189,7 +14195,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 260.35 147.32 0)
+			(at 261.62 144.018 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14764,7 +14770,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 234.95 151.13 0)
+		(at 236.22 147.828 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -14775,7 +14781,7 @@
 		(fields_autoplaced yes)
 		(uuid "8bdb57d6-d158-4bb7-a773-9e483fbdd928")
 		(property "Reference" "C70"
-			(at 238.76 149.8599 0)
+			(at 240.03 146.5579 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14786,7 +14792,7 @@
 			)
 		)
 		(property "Value" "100n"
-			(at 238.76 152.3999 0)
+			(at 240.03 149.0979 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14797,7 +14803,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric_Pad0.74x0.62mm_HandSolder"
-			(at 235.9152 154.94 0)
+			(at 237.1852 151.638 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14808,7 +14814,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 234.95 151.13 0)
+			(at 236.22 147.828 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14819,7 +14825,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 234.95 151.13 0)
+			(at 236.22 147.828 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15441,7 +15447,7 @@
 	)
 	(symbol
 		(lib_id "Amplifier_Operational:TL074")
-		(at 196.85 154.94 0)
+		(at 198.12 151.638 0)
 		(unit 5)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -15449,9 +15455,10 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
+		(fields_autoplaced yes)
 		(uuid "9a7eb39c-ab6c-4e04-aa1f-bf35d2b9ee88")
 		(property "Reference" "U17"
-			(at 193.04 156.2101 0)
+			(at 194.31 150.3679 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15462,7 +15469,7 @@
 			)
 		)
 		(property "Value" "TL074"
-			(at 193.04 153.6701 0)
+			(at 194.31 152.9079 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15473,7 +15480,7 @@
 			)
 		)
 		(property "Footprint" "Package_SO:TSSOP-14_4.4x5mm_P0.65mm"
-			(at 195.58 152.4 0)
+			(at 196.85 149.098 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15484,7 +15491,7 @@
 			)
 		)
 		(property "Datasheet" "http://www.ti.com/lit/ds/symlink/tl071.pdf"
-			(at 198.12 149.86 0)
+			(at 199.39 146.558 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15495,7 +15502,7 @@
 			)
 		)
 		(property "Description" "Quad Low-Noise JFET-Input Operational Amplifiers, DIP-14/SOIC-14"
-			(at 196.85 154.94 0)
+			(at 198.12 151.638 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15680,7 +15687,7 @@
 	)
 	(symbol
 		(lib_id "Device:C_Polarized")
-		(at 260.35 151.13 0)
+		(at 261.62 147.828 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -15691,7 +15698,7 @@
 		(fields_autoplaced yes)
 		(uuid "9cb75a5d-2331-4ed2-8f5e-f1fc210b96f9")
 		(property "Reference" "C72"
-			(at 264.16 148.9709 0)
+			(at 265.43 145.6689 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15702,7 +15709,7 @@
 			)
 		)
 		(property "Value" "47u"
-			(at 264.16 151.5109 0)
+			(at 265.43 148.2089 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15713,7 +15720,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:CP_Elec_5x5.9"
-			(at 261.3152 154.94 0)
+			(at 262.5852 151.638 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15724,7 +15731,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 260.35 151.13 0)
+			(at 261.62 147.828 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15735,7 +15742,7 @@
 			)
 		)
 		(property "Description" "Polarized capacitor"
-			(at 260.35 151.13 0)
+			(at 261.62 147.828 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18756,7 +18763,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 248.92 151.13 0)
+		(at 250.19 147.828 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -18767,7 +18774,7 @@
 		(fields_autoplaced yes)
 		(uuid "e8a8ca81-0116-46a9-a8f6-c762730bfab4")
 		(property "Reference" "C71"
-			(at 252.73 149.8599 0)
+			(at 254 146.5579 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -18778,7 +18785,7 @@
 			)
 		)
 		(property "Value" "100n"
-			(at 252.73 152.3999 0)
+			(at 254 149.0979 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -18789,7 +18796,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric_Pad0.74x0.62mm_HandSolder"
-			(at 249.8852 154.94 0)
+			(at 251.1552 151.638 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18800,7 +18807,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 248.92 151.13 0)
+			(at 250.19 147.828 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18811,7 +18818,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 248.92 151.13 0)
+			(at 250.19 147.828 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19165,7 +19172,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 248.92 158.75 0)
+		(at 250.19 155.448 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -19176,7 +19183,7 @@
 		(fields_autoplaced yes)
 		(uuid "f985933d-6788-4c0e-9b77-d325c4af84a9")
 		(property "Reference" "C76"
-			(at 252.73 157.4799 0)
+			(at 254 154.1779 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -19187,7 +19194,7 @@
 			)
 		)
 		(property "Value" "100n"
-			(at 252.73 160.0199 0)
+			(at 254 156.7179 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -19198,7 +19205,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric_Pad0.74x0.62mm_HandSolder"
-			(at 249.8852 162.56 0)
+			(at 251.1552 159.258 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19209,7 +19216,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 248.92 158.75 0)
+			(at 250.19 155.448 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19220,7 +19227,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 248.92 158.75 0)
+			(at 250.19 155.448 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19247,7 +19254,7 @@
 	)
 	(symbol
 		(lib_id "Amplifier_Operational:LM13700")
-		(at 203.2 154.94 0)
+		(at 204.47 151.638 0)
 		(unit 5)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -19258,7 +19265,7 @@
 		(fields_autoplaced yes)
 		(uuid "fb834b44-0e23-44a3-97a9-adb28ff151b9")
 		(property "Reference" "U19"
-			(at 201.93 153.6699 0)
+			(at 203.2 150.3679 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -19269,7 +19276,7 @@
 			)
 		)
 		(property "Value" "LM13700"
-			(at 201.93 156.2099 0)
+			(at 203.2 152.9079 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -19280,7 +19287,7 @@
 			)
 		)
 		(property "Footprint" "Package_SO:SOIC-16_3.9x9.9mm_P1.27mm"
-			(at 195.58 154.305 0)
+			(at 196.85 151.003 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19291,7 +19298,7 @@
 			)
 		)
 		(property "Datasheet" "http://www.ti.com/lit/ds/symlink/lm13700.pdf"
-			(at 195.58 154.305 0)
+			(at 196.85 151.003 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19302,7 +19309,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 203.2 154.94 0)
+			(at 204.47 151.638 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects

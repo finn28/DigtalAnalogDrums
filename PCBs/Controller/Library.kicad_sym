@@ -1616,14 +1616,6 @@
 					(type background)
 				)
 			)
-			(text "3.3V / 200mA"
-				(at 0 2.54 0)
-				(effects
-					(font
-						(size 1.016 1.016)
-					)
-				)
-			)
 		)
 		(symbol "MCP1781-3302H_DC_1_1"
 			(pin input line

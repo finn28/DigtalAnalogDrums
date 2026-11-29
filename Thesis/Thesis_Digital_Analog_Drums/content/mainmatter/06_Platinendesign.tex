@@ -1,8 +1,76 @@
 \chapter{Platinendesign}
 \label{chap:platinendesign}
 
+Beim Platinendesign wurde sich dazu entschieden die Schaltung auf zwei Platinen aufzuteilen.
+Eine Platine ist für die Spannungsversorgung zuständig und beinhaltet zusätzlich den Microcontroller 
+mit der DAC Ansteuerung. Somit sind die Schaltungen, 
+die viele Störungen auf analoge Signale übertragen können, auf einer Platine.
+Auf der anderen Platine befinden sich die drei analogen Schaltungen der Klangerzeuger
+und der Audiomixer und Ausgangsstufe.
+Zwischen den beiden Platinen befindet sich ein großer Verbinder, der alle DAC Ausgänge, 
+Versorgungsspannungen und Triggersignale an die Klangerzeugerplatine weiterleitet.
+Das Aufteilen der Platine hat den Vorteil, dass beide Platinen anderweitig eingesetzt 
+oder ausgetauscht werden können. 
+Weiterhin hat es den Vorteil, das bei dem Platinenhersteller JLCPCB Platinen 
+kleiner als \qty{10}{\centi\metre} $\times$ \qty{10}{\centi\metre} günstiger sind als eine große. 
+
 \section{Entwurf der Steuerungsplatine}
 \label{sec:steuerungsplatine}
+
+\begin{figure}[htbp]
+    \centering
+    \begin{subfigure}[t]{0.48\textwidth}
+        \centering
+        \includegraphics[
+            width=\linewidth,
+            height=6cm,
+            keepaspectratio
+        ]{images/Steuerungsplatine_top.PNG}
+        \caption{Oberseite (F.Cu)}
+        \label{fig:pcb-fcu}
+    \end{subfigure}
+    \hfill
+    \begin{subfigure}[t]{0.48\textwidth}
+        \centering
+        \includegraphics[
+            width=\linewidth,
+            height=6cm,
+            keepaspectratio
+        ]{images/Steuerungsplatine_bot.PNG}
+        \caption{Unterseite (B.Cu)}
+        \label{fig:pcb-bcu}
+    \end{subfigure}
+
+    \par\medskip
+
+    \begin{subfigure}[t]{0.48\textwidth}
+        \centering
+        \includegraphics[
+            width=\linewidth,
+            height=6cm,
+            keepaspectratio
+        ]{images/Steuerungsplatine_in1.PNG}
+        \caption{Innenlage 1 (In1.Cu)}
+        \label{fig:pcb-in1}
+    \end{subfigure}
+    \hfill
+    % Layer 4: Bottom Layer
+    \begin{subfigure}[t]{0.48\textwidth}
+        \centering
+        \includegraphics[
+            width=\linewidth,
+            height=6cm,
+            keepaspectratio
+        ]{images/Steuerungsplatine_in2.PNG}
+        \caption{Innenlage 2 (In2.Cu)}
+        \label{fig:pcb-in2}
+    \end{subfigure}
+
+    \caption{Darstellung der vier Kupferlagen
+    der entwickelten Leiterplatte}
+    \label{fig:pcb-layer}
+
+\end{figure}
 
 \section{Entwurf der Klangerzeugerplatine}
 \label{sec:klangerzeugerplatine}
