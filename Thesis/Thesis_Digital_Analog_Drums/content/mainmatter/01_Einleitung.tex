@@ -1,0 +1,17 @@
+\chapter{Einleitung}
+\label{chap:einleitung}
+
+% Ausgangslage, Motivation, Zielsetzung und Aufbau der Arbeit.
+\section{Ausgangssituation und Motivation}
+\label{sec:ausgangssituation}
+
+In einer Interdisziplinären Veranstaltung an der HAW-Kiel bin ich auf modulare analoge Synthesizer zur Klangerzeugung aufmerksam geworden. Im Anschluss habe ich mich viel mit analogen Schaltungen beschäftigt und verschiedene Synthesizer-Module entworfen und umgesetzt. Daher möchte ich mich in meiner Bachelorthesis ebenfalls mit der Thematik auseinandersetzten.
+Bei analogen Drum-Synthesizern werden die Klangeigenschaften, beispielsweise einer Kick-Drum, Hi-Hat oder Snare Drum, üblicherweise über Potentiometer eingestellt. Durch die Veränderung verschiedener Parameter lassen sich unterschiedliche Klangcharakteristiken erzeugen. Ein Nachteil dieser Art der Steuerung besteht darin, dass die Einstellungen nicht ohne Weiteres gespeichert und reproduziert werden können. Um einen zuvor erzeugten Klang wiederherzustellen, müssen die entsprechenden Potentiometer erneut manuell eingestellt werden.
+
+\section{Zielsetzung der Arbeit}
+\label{sec:zielsetzung}
+
+Das Ziel ist es, eine Drum-Maschine zu entwickeln, bei der die analoge Klangerzeugung der Kick-Drum, Hi-Hat und Snare Drum erhalten bleibt und durch die Flexibilität einer digitalen Parametersteuerung ergänzt wird. Dadurch können Klangeinstellungen gespeichert, wieder abgerufen und gezielt moduliert werden. Ein Microcontroller ist dafür verantwortlich die Parameter der Schaltung zu steuern und modulieren. Ein weiterer externer Microcontroller übernimmt die Rolle eines Sequencers, der die drei Klangerzeuger in einem definierten Rhythmus auslöst und dem anderen Microcontroller die Parameter übergibt und Modulationskurven setzt.
+Hierfür sollen bestehenden analogen Schaltungen der drei Klangerzeuger so modifiziert werden, dass ihre klangbestimmenden Parameter über digitale Steuersignale beeinflusst werden können. Es soll untersucht werden, welche Variante dafür am geeignetsten ist. KI soll teilweise für die Überprüfung der Schaltungen und im Wesentlichen für die Erzeugung der Microcontrollerfirmware zur Steuerung der digitalen Parameter eingesetzt werden.
+Nach erster prototypischer Evaluation soll eine Leiterplatte entwickelt, gefertigt und bestückt werden. Das System soll in Betrieb genommen und auf seine Funktionsfähigkeit überprüft werden. Dabei soll insbesondere das Verhalten der digital gesteuerten Klangparameter in Hinsicht auf Genauigkeit und Reproduzierbarkeit untersucht werden.
+Ziel ist es nicht einen Vollständigen funktionsfähigen bedienbaren Sequencer für die digital ansteuerbaren Klangerzeuger zu bauen, sondern das Konzept zu testen, wie gut sich die Klangerzeuger digital ansteuern lassen.

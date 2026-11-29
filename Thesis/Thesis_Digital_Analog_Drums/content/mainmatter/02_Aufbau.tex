@@ -1,0 +1,113 @@
+\chapter{Aufbau}
+\label{chap:aufbau}
+
+\section{Anforderungsliste}
+\label{sec:anforderungen}
+
+In der folgenden Tabelle werden die Anforderungen der Mixed-Signal Schaltung zur digitalen Steuerung
+festgehalten. Die Kennungen dienen der späteren Zuordnung bei Entwurf und Bewertung.
+
+\begin{table}[H]
+  \centering
+  \begin{tabularx}{\textwidth}{@{}p{1.3cm}>{\raggedright\arraybackslash}X@{}}
+    \toprule
+    \textbf{Nr.} & \textbf{Anforderung} \\
+    \midrule
+    A1 & Analoge Klangerzeugung durch FM Drum (Kick), Hi-Hat und Snare Drum. \\
+    A2 & Digitales Ansteuern aller Parameter 
+        der analogen Klangerzeuger über einen Microcontroller \\
+    A3 & Modulation der Klangparameter durch auswählbare zeitabhängige
+         Steuersignale, beispielsweise zur Formung von Transienten in einer Kick Drum \\
+    A4 & Zusammenführung der drei Audiosignale über einen Mixer mit
+         einstellbarer Verstärkung. \\
+    A5 & Audioausgang mit Softclipping sowie einstellbarer Verstärkung
+         und Offsetspannung. \\
+    A6 & Schnittstelle für einen externen Microcontroller, 
+        der die Klangerzeuger auslöst und Parameteränderungen übermittelt. \\
+    A7 & Bereitstellung einer symmetrischen Versorgung von
+         $\pm 12\,\mathrm{V}$ für die analogen Schaltungen. \\
+    \bottomrule
+  \end{tabularx}
+  \caption{Anforderungen an die digital steuerbare Drum-Maschine}
+  \label{tab:anforderungen}
+\end{table}
+
+\section{Parameterbeschreibung der Klangerzeuger}
+\label{sec:parameterbeschreibung}
+
+In diesem Kapitel werden tabellarisch alle Parameter der drei Klangerzeuger aufgelistet,
+die klangliche Wirkung beschrieben und der Einstellbereich angegeben.
+
+% Die folgenden Tabellen sind Arbeitsvorlagen. Namen und Bereiche erst
+% nach Abgleich mit den jeweiligen Schaltplaenen festlegen.
+% Pro Klangerzeuger nach Bedarf vier bis sechs Parameterzeilen verwenden.
+
+\subsection{FM Drum}
+\label{subsec:fm-drum-parameter}
+
+4 modi durch schalter selektierbar
+
+\begin{table}[H]
+  \centering
+  \begin{tabularx}{\textwidth}{@{}p{2.8cm}>{\raggedright\arraybackslash}X p{2.2cm}p{2.7cm}@{}}
+    \toprule
+    \textbf{Parameter} & \textbf{Klangliche Wirkung} &
+    \textbf{Bereich} \\
+    \midrule
+    Pitch & setzt die Tonhöhe & \qtyrange{30}{250}{\hertz}  \\
+    Shape & verändert die Oscillatorwellenform von Dreieck über Sinus bis zu Rechteckwelle & --  \\
+    Decay & Abklingzeit der FM Drum Hüllkurve & \qtyrange{10}{500}{\milli\second}  \\
+    Pitchbenddecay & Abklingzeit der Pitchbend Hüllkurve & \qtyrange{10}{500}{\milli\second} \\
+    Pitchbendlevel & gibt an, mit welcher Intensität die Hüllkurve die Tonhöhe verändert  & --  \\
+    FM Pitch & ändert die Frequenz für Frequenzmodulation  & \qtyrange{3}{100}{\hertz}  \\  
+    \bottomrule
+  \end{tabularx}
+  \caption{Parameter der FM Drum (Arbeitsvorlage)}
+  \label{tab:parameter-fm-drum}
+\end{table}
+
+% Hier anschliessend in einem kurzen Absatz erklaeren, wie sich die
+% wesentlichen Parameter klanglich auswirken; keine Messwerte erfinden.
+
+\subsection{Hi-Hat}
+\label{subsec:hi-hat-parameter}
+
+
+\begin{table}[H]
+  \centering
+  \begin{tabularx}{\textwidth}{@{}p{2.8cm}>{\raggedright\arraybackslash}X p{2.2cm}p{2.7cm}@{}}
+    \toprule
+    \textbf{Parameter} & \textbf{Klangliche Wirkung} &
+    \textbf{Bereich}\\
+    \midrule
+    Pitch & verändert die Tonhöhe der Oszillatoren & --  \\
+    Tone & verändert die Klangfarbe der Hi-Hat & --  \\
+    Deacy & Abklingzeit der Hi-Hat Hüllkurve & \qtyrange{10}{500}{\milli\second}  \\
+    Open & gibt an, auf welche Restlautstärke die Hüllkurve zurückgeht & \qtyrange{0}{100}{\percent}  \\
+    \bottomrule
+  \end{tabularx}
+  \caption{Parameter der Hi-Hat (Arbeitsvorlage)}
+  \label{tab:parameter-hi-hat}
+\end{table}
+
+\subsection{Snare Drum}
+\label{subsec:snare-drum-parameter}
+
+
+\begin{table}[H]
+  \centering
+  \begin{tabularx}{\textwidth}{@{}p{2.8cm}>{\raggedright\arraybackslash}X p{2.2cm}p{2.7cm}@{}}
+    \toprule
+    \textbf{Parameter} & \textbf{Klangliche Wirkung} &
+    \textbf{Bereich}  \\
+    \midrule
+    Noise Decay & Abklingzeit der Noise Hüllkurve & \qtyrange{10}{500}{\milli\second}  \\
+    Drum Decay & Abklingzeit der Drum Hüllkurve & \qtyrange{10}{500}{\milli\second}  \\
+    Drum Pitch 3 & Tonhöhe der Drum & \qtyrange{30}{250}{\hertz}  \\
+    Drum Attack Pitch ENV & Attack Zeit von der Pitch Hüllkurve  & \qtyrange{2}{30}{\milli\second}  \\
+    Drum VCA & Lautstärke der Drum & \qtyrange{0}{100}{\percent}  \\
+    \bottomrule
+  \end{tabularx}
+  \caption{Parameter der Snare Drum (Arbeitsvorlage)}
+  \label{tab:parameter-snare-drum}
+\end{table}

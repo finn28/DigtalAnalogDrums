@@ -150,14 +150,14 @@
 			(outputdirectory "")
 		)
 	)
-	(footprint "Capacitor_THT:C_Disc_D7.0mm_W2.5mm_P5.00mm"
+	(footprint "Capacitor_THT:C_Rect_L7.0mm_W2.5mm_P5.00mm"
 		(layer "F.Cu")
 		(uuid "0082dade-3fee-46f4-8b6a-7832b528dedf")
 		(at 166.15 96.95 90)
-		(descr "C, Disc series, Radial, pin pitch=5.00mm, diameter*width=7*2.5mm^2, Capacitor, http://cdn-reichelt.de/documents/datenblatt/B300/DS_KERKO_TC.pdf")
-		(tags "C Disc series Radial pin pitch 5.00mm diameter 7mm width 2.5mm Capacitor")
+		(descr "C, Rect series, Radial, pin pitch=5.00mm, length*width=7*2.5mm^2, Capacitor")
+		(tags "C Rect series Radial pin pitch 5.00mm length 7mm width 2.5mm Capacitor")
 		(property "Reference" "C90"
-			(at 2.65 0.601 90)
+			(at 2.5 -2.5 90)
 			(layer "F.SilkS")
 			(uuid "cf22575d-aa00-4d49-b766-3d7e637ffa2d")
 			(effects
@@ -168,7 +168,7 @@
 			)
 		)
 		(property "Value" "33n"
-			(at 3 2.4 90)
+			(at 2.5 2.5 90)
 			(layer "F.Fab")
 			(uuid "36e51606-1bae-4750-a29d-d92900bbe4ac")
 			(effects
@@ -318,7 +318,7 @@
 			(uuid "47e0d540-07d4-4014-8eb3-15135a3e22b7")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_THT.3dshapes/C_Disc_D7.0mm_W2.5mm_P5.00mm.step"
+		(model "${KICAD10_3DMODEL_DIR}/Capacitor_THT.3dshapes/C_Rect_L7.0mm_W2.5mm_P5.00mm.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -896,14 +896,14 @@
 			)
 		)
 	)
-	(footprint "Capacitor_THT:C_Disc_D7.0mm_W2.5mm_P5.00mm"
+	(footprint "Capacitor_THT:C_Rect_L7.0mm_W2.5mm_P5.00mm"
 		(layer "F.Cu")
 		(uuid "032c85e9-34ac-4709-8ffe-78e1d8d7920f")
 		(at 159.5375 120.75 90)
-		(descr "C, Disc series, Radial, pin pitch=5.00mm, diameter*width=7*2.5mm^2, Capacitor, http://cdn-reichelt.de/documents/datenblatt/B300/DS_KERKO_TC.pdf")
-		(tags "C Disc series Radial pin pitch 5.00mm diameter 7mm width 2.5mm Capacitor")
+		(descr "C, Rect series, Radial, pin pitch=5.00mm, length*width=7*2.5mm^2, Capacitor")
+		(tags "C Rect series Radial pin pitch 5.00mm length 7mm width 2.5mm Capacitor")
 		(property "Reference" "C52"
-			(at 2.575 -0.1125 90)
+			(at 2.5 -2.5 90)
 			(layer "F.SilkS")
 			(uuid "19d978b1-caf7-4075-a122-4f870bb7a347")
 			(effects
@@ -1064,7 +1064,7 @@
 			(uuid "fb3a858e-9ef6-4cc2-9844-40862b412e2c")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_THT.3dshapes/C_Disc_D7.0mm_W2.5mm_P5.00mm.step"
+		(model "${KICAD10_3DMODEL_DIR}/Capacitor_THT.3dshapes/C_Rect_L7.0mm_W2.5mm_P5.00mm.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -3782,14 +3782,14 @@
 			)
 		)
 	)
-	(footprint "Capacitor_THT:C_Disc_D7.0mm_W2.5mm_P5.00mm"
+	(footprint "Capacitor_THT:C_Rect_L7.0mm_W2.5mm_P5.00mm"
 		(layer "F.Cu")
 		(uuid "0f5e155a-7dff-46af-bc4c-75d02fead51e")
 		(at 168.65 65.6 180)
-		(descr "C, Disc series, Radial, pin pitch=5.00mm, diameter*width=7*2.5mm^2, Capacitor, http://cdn-reichelt.de/documents/datenblatt/B300/DS_KERKO_TC.pdf")
-		(tags "C Disc series Radial pin pitch 5.00mm diameter 7mm width 2.5mm Capacitor")
+		(descr "C, Rect series, Radial, pin pitch=5.00mm, length*width=7*2.5mm^2, Capacitor")
+		(tags "C Rect series Radial pin pitch 5.00mm length 7mm width 2.5mm Capacitor")
 		(property "Reference" "C60"
-			(at 2.4 -0.2 0)
+			(at 2.5 -2.5 0)
 			(layer "F.SilkS")
 			(uuid "77fb1063-151a-4a6c-a4db-d7cb4fe451c4")
 			(effects
@@ -3950,7 +3950,7 @@
 			(uuid "02c2d09b-e4ad-484e-bce9-a4e357c7533a")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_THT.3dshapes/C_Disc_D7.0mm_W2.5mm_P5.00mm.step"
+		(model "${KICAD10_3DMODEL_DIR}/Capacitor_THT.3dshapes/C_Rect_L7.0mm_W2.5mm_P5.00mm.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -4726,14 +4726,14 @@
 			)
 		)
 	)
-	(footprint "Capacitor_THT:C_Disc_D7.0mm_W2.5mm_P5.00mm"
+	(footprint "Capacitor_THT:C_Rect_L7.0mm_W2.5mm_P5.00mm"
 		(layer "F.Cu")
 		(uuid "12547f33-8f78-4ce6-a7d5-b039144be0e8")
 		(at 183.15 93.1 -90)
-		(descr "C, Disc series, Radial, pin pitch=5.00mm, diameter*width=7*2.5mm^2, Capacitor, http://cdn-reichelt.de/documents/datenblatt/B300/DS_KERKO_TC.pdf")
-		(tags "C Disc series Radial pin pitch 5.00mm diameter 7mm width 2.5mm Capacitor")
+		(descr "C, Rect series, Radial, pin pitch=5.00mm, length*width=7*2.5mm^2, Capacitor")
+		(tags "C Rect series Radial pin pitch 5.00mm length 7mm width 2.5mm Capacitor")
 		(property "Reference" "C86"
-			(at 2.45 0.05 90)
+			(at 2.5 -2.5 90)
 			(layer "F.SilkS")
 			(uuid "f1197199-3768-4dbd-b13b-f6daa06fe5f3")
 			(effects
@@ -4894,7 +4894,7 @@
 			(uuid "e855c473-a92c-4b2e-aacc-a623d29f3f40")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_THT.3dshapes/C_Disc_D7.0mm_W2.5mm_P5.00mm.step"
+		(model "${KICAD10_3DMODEL_DIR}/Capacitor_THT.3dshapes/C_Rect_L7.0mm_W2.5mm_P5.00mm.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -8488,14 +8488,14 @@
 			)
 		)
 	)
-	(footprint "Capacitor_THT:C_Disc_D7.0mm_W2.5mm_P5.00mm"
+	(footprint "Capacitor_THT:C_Rect_L7.0mm_W2.5mm_P5.00mm"
 		(layer "F.Cu")
 		(uuid "1e537234-de85-4fe3-9ec9-89e5863657bf")
 		(at 176.75 98.1 90)
-		(descr "C, Disc series, Radial, pin pitch=5.00mm, diameter*width=7*2.5mm^2, Capacitor, http://cdn-reichelt.de/documents/datenblatt/B300/DS_KERKO_TC.pdf")
-		(tags "C Disc series Radial pin pitch 5.00mm diameter 7mm width 2.5mm Capacitor")
+		(descr "C, Rect series, Radial, pin pitch=5.00mm, length*width=7*2.5mm^2, Capacitor")
+		(tags "C Rect series Radial pin pitch 5.00mm length 7mm width 2.5mm Capacitor")
 		(property "Reference" "C89"
-			(at 2.575 0.025 90)
+			(at 2.5 -2.5 90)
 			(layer "F.SilkS")
 			(uuid "a47ee5e3-42df-44ad-81da-80f0b0e62323")
 			(effects
@@ -8656,7 +8656,7 @@
 			(uuid "30dfcb2c-6863-4d3f-b3bf-be90846b16ad")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_THT.3dshapes/C_Disc_D7.0mm_W2.5mm_P5.00mm.step"
+		(model "${KICAD10_3DMODEL_DIR}/Capacitor_THT.3dshapes/C_Rect_L7.0mm_W2.5mm_P5.00mm.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -8668,14 +8668,14 @@
 			)
 		)
 	)
-	(footprint "Capacitor_THT:C_Disc_D7.0mm_W2.5mm_P5.00mm"
+	(footprint "Capacitor_THT:C_Rect_L7.0mm_W2.5mm_P5.00mm"
 		(layer "F.Cu")
 		(uuid "1ee0a15a-6e10-4511-b821-803efb0098b2")
 		(at 168.65 70.8 180)
-		(descr "C, Disc series, Radial, pin pitch=5.00mm, diameter*width=7*2.5mm^2, Capacitor, http://cdn-reichelt.de/documents/datenblatt/B300/DS_KERKO_TC.pdf")
-		(tags "C Disc series Radial pin pitch 5.00mm diameter 7mm width 2.5mm Capacitor")
+		(descr "C, Rect series, Radial, pin pitch=5.00mm, length*width=7*2.5mm^2, Capacitor")
+		(tags "C Rect series Radial pin pitch 5.00mm length 7mm width 2.5mm Capacitor")
 		(property "Reference" "C61"
-			(at 2.375 -0.025 0)
+			(at 2.5 -2.5 0)
 			(layer "F.SilkS")
 			(uuid "41fa438d-4ec0-401a-9f5c-dcb2c887f514")
 			(effects
@@ -8836,7 +8836,7 @@
 			(uuid "16e4106a-9b1b-4102-b197-9d451f04fff9")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_THT.3dshapes/C_Disc_D7.0mm_W2.5mm_P5.00mm.step"
+		(model "${KICAD10_3DMODEL_DIR}/Capacitor_THT.3dshapes/C_Rect_L7.0mm_W2.5mm_P5.00mm.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -18420,14 +18420,14 @@
 			)
 		)
 	)
-	(footprint "Capacitor_THT:C_Disc_D7.0mm_W2.5mm_P5.00mm"
+	(footprint "Capacitor_THT:C_Rect_L7.0mm_W2.5mm_P5.00mm"
 		(layer "F.Cu")
 		(uuid "3dc94898-f401-49ba-a9d4-ca84039cf28e")
 		(at 178.816 74.549 180)
-		(descr "C, Disc series, Radial, pin pitch=5.00mm, diameter*width=7*2.5mm^2, Capacitor, http://cdn-reichelt.de/documents/datenblatt/B300/DS_KERKO_TC.pdf")
-		(tags "C Disc series Radial pin pitch 5.00mm diameter 7mm width 2.5mm Capacitor")
+		(descr "C, Rect series, Radial, pin pitch=5.00mm, length*width=7*2.5mm^2, Capacitor")
+		(tags "C Rect series Radial pin pitch 5.00mm length 7mm width 2.5mm Capacitor")
 		(property "Reference" "C78"
-			(at 2.5 -0.05 0)
+			(at 2.5 -2.5 0)
 			(layer "F.SilkS")
 			(uuid "590d4ffd-799b-4b65-b6de-3a285cf55698")
 			(effects
@@ -18588,7 +18588,7 @@
 			(uuid "fc721b14-b61d-4165-bfe1-da5b4d8d637c")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_THT.3dshapes/C_Disc_D7.0mm_W2.5mm_P5.00mm.step"
+		(model "${KICAD10_3DMODEL_DIR}/Capacitor_THT.3dshapes/C_Rect_L7.0mm_W2.5mm_P5.00mm.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -19620,14 +19620,14 @@
 			)
 		)
 	)
-	(footprint "Capacitor_THT:C_Disc_D7.0mm_W2.5mm_P5.00mm"
+	(footprint "Capacitor_THT:C_Rect_L7.0mm_W2.5mm_P5.00mm"
 		(layer "F.Cu")
 		(uuid "41aab88f-e4f8-4a13-9a83-80e4b69f942b")
 		(at 162.5 105.4 90)
-		(descr "C, Disc series, Radial, pin pitch=5.00mm, diameter*width=7*2.5mm^2, Capacitor, http://cdn-reichelt.de/documents/datenblatt/B300/DS_KERKO_TC.pdf")
-		(tags "C Disc series Radial pin pitch 5.00mm diameter 7mm width 2.5mm Capacitor")
+		(descr "C, Rect series, Radial, pin pitch=5.00mm, length*width=7*2.5mm^2, Capacitor")
+		(tags "C Rect series Radial pin pitch 5.00mm length 7mm width 2.5mm Capacitor")
 		(property "Reference" "C94"
-			(at 2.55 -0.075 90)
+			(at 2.5 -2.5 90)
 			(layer "F.SilkS")
 			(uuid "c7134fc6-2b0f-4789-8a7e-995a393f34a4")
 			(effects
@@ -19788,7 +19788,7 @@
 			(uuid "432c69e5-66dd-4506-9162-a2952e3e57e6")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_THT.3dshapes/C_Disc_D7.0mm_W2.5mm_P5.00mm.step"
+		(model "${KICAD10_3DMODEL_DIR}/Capacitor_THT.3dshapes/C_Rect_L7.0mm_W2.5mm_P5.00mm.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -34644,14 +34644,14 @@
 			)
 		)
 	)
-	(footprint "Capacitor_THT:C_Disc_D7.0mm_W2.5mm_P5.00mm"
+	(footprint "Capacitor_THT:C_Rect_L7.0mm_W2.5mm_P5.00mm"
 		(layer "F.Cu")
 		(uuid "72886f6f-6378-4a24-8cfc-5fb6465b9bd1")
 		(at 132.8 94.8 90)
-		(descr "C, Disc series, Radial, pin pitch=5.00mm, diameter*width=7*2.5mm^2, Capacitor, http://cdn-reichelt.de/documents/datenblatt/B300/DS_KERKO_TC.pdf")
-		(tags "C Disc series Radial pin pitch 5.00mm diameter 7mm width 2.5mm Capacitor")
+		(descr "C, Rect series, Radial, pin pitch=5.00mm, length*width=7*2.5mm^2, Capacitor")
+		(tags "C Rect series Radial pin pitch 5.00mm length 7mm width 2.5mm Capacitor")
 		(property "Reference" "C93"
-			(at 2.6 -0.15 90)
+			(at 2.5 -2.5 90)
 			(layer "F.SilkS")
 			(uuid "bee947ee-340d-44d9-a4f2-e3bcd96d4eb4")
 			(effects
@@ -34812,7 +34812,7 @@
 			(uuid "bf40d6d2-c1da-4d8e-8c2d-41757182c201")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_THT.3dshapes/C_Disc_D7.0mm_W2.5mm_P5.00mm.step"
+		(model "${KICAD10_3DMODEL_DIR}/Capacitor_THT.3dshapes/C_Rect_L7.0mm_W2.5mm_P5.00mm.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -37082,14 +37082,14 @@
 			)
 		)
 	)
-	(footprint "Capacitor_THT:C_Disc_D7.0mm_W2.5mm_P5.00mm"
+	(footprint "Capacitor_THT:C_Rect_L7.0mm_W2.5mm_P5.00mm"
 		(layer "F.Cu")
 		(uuid "79410a9f-b02f-4767-991e-fac688eb7dab")
 		(at 148.9 56.4 180)
-		(descr "C, Disc series, Radial, pin pitch=5.00mm, diameter*width=7*2.5mm^2, Capacitor, http://cdn-reichelt.de/documents/datenblatt/B300/DS_KERKO_TC.pdf")
-		(tags "C Disc series Radial pin pitch 5.00mm diameter 7mm width 2.5mm Capacitor")
+		(descr "C, Rect series, Radial, pin pitch=5.00mm, length*width=7*2.5mm^2, Capacitor")
+		(tags "C Rect series Radial pin pitch 5.00mm length 7mm width 2.5mm Capacitor")
 		(property "Reference" "C64"
-			(at 2.55 0.125 0)
+			(at 2.5 -2.5 0)
 			(layer "F.SilkS")
 			(uuid "ca08413d-e833-4f75-9f67-6b595b22ae04")
 			(effects
@@ -37250,7 +37250,7 @@
 			(uuid "b3c4e3a8-1ea2-4cf7-bbc8-489c0c33d9d2")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_THT.3dshapes/C_Disc_D7.0mm_W2.5mm_P5.00mm.step"
+		(model "${KICAD10_3DMODEL_DIR}/Capacitor_THT.3dshapes/C_Rect_L7.0mm_W2.5mm_P5.00mm.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -37420,14 +37420,14 @@
 			)
 		)
 	)
-	(footprint "Capacitor_THT:C_Disc_D7.0mm_W2.5mm_P5.00mm"
+	(footprint "Capacitor_THT:C_Rect_L7.0mm_W2.5mm_P5.00mm"
 		(layer "F.Cu")
 		(uuid "79bc3489-216a-4f9c-8c2e-ac53674a9eaa")
 		(at 134.15 70.65 180)
-		(descr "C, Disc series, Radial, pin pitch=5.00mm, diameter*width=7*2.5mm^2, Capacitor, http://cdn-reichelt.de/documents/datenblatt/B300/DS_KERKO_TC.pdf")
-		(tags "C Disc series Radial pin pitch 5.00mm diameter 7mm width 2.5mm Capacitor")
+		(descr "C, Rect series, Radial, pin pitch=5.00mm, length*width=7*2.5mm^2, Capacitor")
+		(tags "C Rect series Radial pin pitch 5.00mm length 7mm width 2.5mm Capacitor")
 		(property "Reference" "C81"
-			(at 2.575 0.1 0)
+			(at 2.5 -2.5 0)
 			(layer "F.SilkS")
 			(uuid "1bff6a24-d144-438b-bb70-bbb9ddbda143")
 			(effects
@@ -37588,7 +37588,7 @@
 			(uuid "8a16f422-f804-4fc8-ac2f-c5a4e66420ab")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_THT.3dshapes/C_Disc_D7.0mm_W2.5mm_P5.00mm.step"
+		(model "${KICAD10_3DMODEL_DIR}/Capacitor_THT.3dshapes/C_Rect_L7.0mm_W2.5mm_P5.00mm.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -38363,14 +38363,14 @@
 			)
 		)
 	)
-	(footprint "Capacitor_THT:C_Disc_D7.0mm_W2.5mm_P5.00mm"
+	(footprint "Capacitor_THT:C_Rect_L7.0mm_W2.5mm_P5.00mm"
 		(layer "F.Cu")
 		(uuid "7cb22b08-99f9-4853-8d1b-f519a8487c69")
 		(at 143.9 59.6)
-		(descr "C, Disc series, Radial, pin pitch=5.00mm, diameter*width=7*2.5mm^2, Capacitor, http://cdn-reichelt.de/documents/datenblatt/B300/DS_KERKO_TC.pdf")
-		(tags "C Disc series Radial pin pitch 5.00mm diameter 7mm width 2.5mm Capacitor")
+		(descr "C, Rect series, Radial, pin pitch=5.00mm, length*width=7*2.5mm^2, Capacitor")
+		(tags "C Rect series Radial pin pitch 5.00mm length 7mm width 2.5mm Capacitor")
 		(property "Reference" "C63"
-			(at 2.5 0 0)
+			(at 2.5 -2.5 0)
 			(layer "F.SilkS")
 			(uuid "89216315-30be-46cf-aede-85963eae91de")
 			(effects
@@ -38531,7 +38531,7 @@
 			(uuid "a0d47eab-a997-44df-abce-efe69b90a230")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_THT.3dshapes/C_Disc_D7.0mm_W2.5mm_P5.00mm.step"
+		(model "${KICAD10_3DMODEL_DIR}/Capacitor_THT.3dshapes/C_Rect_L7.0mm_W2.5mm_P5.00mm.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -40261,14 +40261,14 @@
 			)
 		)
 	)
-	(footprint "Capacitor_THT:C_Disc_D7.0mm_W2.5mm_P5.00mm"
+	(footprint "Capacitor_THT:C_Rect_L7.0mm_W2.5mm_P5.00mm"
 		(layer "F.Cu")
 		(uuid "84e005c8-eba6-46b1-9f48-abee84a5ae35")
 		(at 179.95 98.1 90)
-		(descr "C, Disc series, Radial, pin pitch=5.00mm, diameter*width=7*2.5mm^2, Capacitor, http://cdn-reichelt.de/documents/datenblatt/B300/DS_KERKO_TC.pdf")
-		(tags "C Disc series Radial pin pitch 5.00mm diameter 7mm width 2.5mm Capacitor")
+		(descr "C, Rect series, Radial, pin pitch=5.00mm, length*width=7*2.5mm^2, Capacitor")
+		(tags "C Rect series Radial pin pitch 5.00mm length 7mm width 2.5mm Capacitor")
 		(property "Reference" "C85"
-			(at 2.55 0.125 90)
+			(at 2.5 -2.5 90)
 			(layer "F.SilkS")
 			(uuid "dd82fb2f-686c-4795-ae1e-9a94e5183734")
 			(effects
@@ -40429,7 +40429,7 @@
 			(uuid "930d2527-f977-447c-8886-d8a0cc0fb99a")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_THT.3dshapes/C_Disc_D7.0mm_W2.5mm_P5.00mm.step"
+		(model "${KICAD10_3DMODEL_DIR}/Capacitor_THT.3dshapes/C_Rect_L7.0mm_W2.5mm_P5.00mm.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -44687,14 +44687,14 @@
 			)
 		)
 	)
-	(footprint "Capacitor_THT:C_Disc_D7.0mm_W2.5mm_P5.00mm"
+	(footprint "Capacitor_THT:C_Rect_L7.0mm_W2.5mm_P5.00mm"
 		(layer "F.Cu")
 		(uuid "940c39d8-2b24-412e-8381-9f6f304fd4c6")
 		(at 183.65 61.8)
-		(descr "C, Disc series, Radial, pin pitch=5.00mm, diameter*width=7*2.5mm^2, Capacitor, http://cdn-reichelt.de/documents/datenblatt/B300/DS_KERKO_TC.pdf")
-		(tags "C Disc series Radial pin pitch 5.00mm diameter 7mm width 2.5mm Capacitor")
+		(descr "C, Rect series, Radial, pin pitch=5.00mm, length*width=7*2.5mm^2, Capacitor")
+		(tags "C Rect series Radial pin pitch 5.00mm length 7mm width 2.5mm Capacitor")
 		(property "Reference" "C79"
-			(at 2.525 0.1 0)
+			(at 2.5 -2.5 0)
 			(layer "F.SilkS")
 			(uuid "b312a642-dc48-4230-b6b2-c06361f16cbc")
 			(effects
@@ -44855,7 +44855,7 @@
 			(uuid "62296dab-9451-4256-b54a-8819b00fde54")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_THT.3dshapes/C_Disc_D7.0mm_W2.5mm_P5.00mm.step"
+		(model "${KICAD10_3DMODEL_DIR}/Capacitor_THT.3dshapes/C_Rect_L7.0mm_W2.5mm_P5.00mm.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -44867,14 +44867,14 @@
 			)
 		)
 	)
-	(footprint "Capacitor_THT:C_Disc_D7.0mm_W2.5mm_P5.00mm"
+	(footprint "Capacitor_THT:C_Rect_L7.0mm_W2.5mm_P5.00mm"
 		(layer "F.Cu")
 		(uuid "953495e1-f969-4abe-804d-5e9012c6aeb2")
 		(at 150.4 74.7 90)
-		(descr "C, Disc series, Radial, pin pitch=5.00mm, diameter*width=7*2.5mm^2, Capacitor, http://cdn-reichelt.de/documents/datenblatt/B300/DS_KERKO_TC.pdf")
-		(tags "C Disc series Radial pin pitch 5.00mm diameter 7mm width 2.5mm Capacitor")
+		(descr "C, Rect series, Radial, pin pitch=5.00mm, length*width=7*2.5mm^2, Capacitor")
+		(tags "C Rect series Radial pin pitch 5.00mm length 7mm width 2.5mm Capacitor")
 		(property "Reference" "C66"
-			(at 2.65 0.075 90)
+			(at 2.5 -2.5 90)
 			(layer "F.SilkS")
 			(uuid "b868c275-a78c-43d6-aa38-90c7eaee9d66")
 			(effects
@@ -45035,7 +45035,7 @@
 			(uuid "1b57c7a1-5742-48a8-8247-f4d4ec57fabf")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_THT.3dshapes/C_Disc_D7.0mm_W2.5mm_P5.00mm.step"
+		(model "${KICAD10_3DMODEL_DIR}/Capacitor_THT.3dshapes/C_Rect_L7.0mm_W2.5mm_P5.00mm.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -48025,14 +48025,14 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "Capacitor_THT:C_Disc_D7.0mm_W2.5mm_P5.00mm"
+	(footprint "Capacitor_THT:C_Rect_L7.0mm_W2.5mm_P5.00mm"
 		(layer "F.Cu")
 		(uuid "a21c2d5e-5c69-4626-8354-fdae6e2d2dd7")
 		(at 183.6 72.2)
-		(descr "C, Disc series, Radial, pin pitch=5.00mm, diameter*width=7*2.5mm^2, Capacitor, http://cdn-reichelt.de/documents/datenblatt/B300/DS_KERKO_TC.pdf")
-		(tags "C Disc series Radial pin pitch 5.00mm diameter 7mm width 2.5mm Capacitor")
+		(descr "C, Rect series, Radial, pin pitch=5.00mm, length*width=7*2.5mm^2, Capacitor")
+		(tags "C Rect series Radial pin pitch 5.00mm length 7mm width 2.5mm Capacitor")
 		(property "Reference" "C62"
-			(at 2.45 0.125 0)
+			(at 2.5 -2.5 0)
 			(layer "F.SilkS")
 			(uuid "71651ada-0454-470f-8416-b5b12f593b87")
 			(effects
@@ -48193,7 +48193,7 @@
 			(uuid "7e9c652a-77f1-4496-bf02-edc3b1f9b61a")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_THT.3dshapes/C_Disc_D7.0mm_W2.5mm_P5.00mm.step"
+		(model "${KICAD10_3DMODEL_DIR}/Capacitor_THT.3dshapes/C_Rect_L7.0mm_W2.5mm_P5.00mm.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -50953,14 +50953,14 @@
 			)
 		)
 	)
-	(footprint "Capacitor_THT:C_Disc_D7.0mm_W2.5mm_P5.00mm"
+	(footprint "Capacitor_THT:C_Rect_L7.0mm_W2.5mm_P5.00mm"
 		(layer "F.Cu")
 		(uuid "aead2aff-f8dd-4c29-8803-e1f502e1f2ef")
 		(at 183.6 67)
-		(descr "C, Disc series, Radial, pin pitch=5.00mm, diameter*width=7*2.5mm^2, Capacitor, http://cdn-reichelt.de/documents/datenblatt/B300/DS_KERKO_TC.pdf")
-		(tags "C Disc series Radial pin pitch 5.00mm diameter 7mm width 2.5mm Capacitor")
+		(descr "C, Rect series, Radial, pin pitch=5.00mm, length*width=7*2.5mm^2, Capacitor")
+		(tags "C Rect series Radial pin pitch 5.00mm length 7mm width 2.5mm Capacitor")
 		(property "Reference" "C67"
-			(at 2.675 -0.05 0)
+			(at 2.5 -2.5 0)
 			(layer "F.SilkS")
 			(uuid "565006ac-7395-4709-9032-0966728a3e5a")
 			(effects
@@ -51121,7 +51121,7 @@
 			(uuid "8e405322-2925-45de-a3e7-6c9c96456335")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_THT.3dshapes/C_Disc_D7.0mm_W2.5mm_P5.00mm.step"
+		(model "${KICAD10_3DMODEL_DIR}/Capacitor_THT.3dshapes/C_Rect_L7.0mm_W2.5mm_P5.00mm.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -51923,14 +51923,14 @@
 			)
 		)
 	)
-	(footprint "Capacitor_THT:C_Disc_D7.0mm_W2.5mm_P5.00mm"
+	(footprint "Capacitor_THT:C_Rect_L7.0mm_W2.5mm_P5.00mm"
 		(layer "F.Cu")
 		(uuid "b3416e9f-f99e-482e-a5d6-2c34af9b0cd1")
 		(at 190.6 93.2 -90)
-		(descr "C, Disc series, Radial, pin pitch=5.00mm, diameter*width=7*2.5mm^2, Capacitor, http://cdn-reichelt.de/documents/datenblatt/B300/DS_KERKO_TC.pdf")
-		(tags "C Disc series Radial pin pitch 5.00mm diameter 7mm width 2.5mm Capacitor")
+		(descr "C, Rect series, Radial, pin pitch=5.00mm, length*width=7*2.5mm^2, Capacitor")
+		(tags "C Rect series Radial pin pitch 5.00mm length 7mm width 2.5mm Capacitor")
 		(property "Reference" "C91"
-			(at 2.175 0.05 90)
+			(at 2.5 -2.5 90)
 			(layer "F.SilkS")
 			(uuid "11354923-186a-4a70-852c-7437134efa27")
 			(effects
@@ -52091,7 +52091,7 @@
 			(uuid "d6dd91ee-2c22-4548-821d-dc12653a890a")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_THT.3dshapes/C_Disc_D7.0mm_W2.5mm_P5.00mm.step"
+		(model "${KICAD10_3DMODEL_DIR}/Capacitor_THT.3dshapes/C_Rect_L7.0mm_W2.5mm_P5.00mm.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -52103,14 +52103,14 @@
 			)
 		)
 	)
-	(footprint "Capacitor_THT:C_Disc_D7.0mm_W2.5mm_P5.00mm"
+	(footprint "Capacitor_THT:C_Rect_L7.0mm_W2.5mm_P5.00mm"
 		(layer "F.Cu")
 		(uuid "b518d62e-078a-4bf6-a5fc-ef1063e92a7f")
 		(at 129.7 89.8 -90)
-		(descr "C, Disc series, Radial, pin pitch=5.00mm, diameter*width=7*2.5mm^2, Capacitor, http://cdn-reichelt.de/documents/datenblatt/B300/DS_KERKO_TC.pdf")
-		(tags "C Disc series Radial pin pitch 5.00mm diameter 7mm width 2.5mm Capacitor")
+		(descr "C, Rect series, Radial, pin pitch=5.00mm, length*width=7*2.5mm^2, Capacitor")
+		(tags "C Rect series Radial pin pitch 5.00mm length 7mm width 2.5mm Capacitor")
 		(property "Reference" "C92"
-			(at 2.35 0 90)
+			(at 2.5 -2.5 90)
 			(layer "F.SilkS")
 			(uuid "928baa8c-8ba4-4c50-82b8-869aff9c3c6e")
 			(effects
@@ -52271,7 +52271,7 @@
 			(uuid "c240a008-b23e-4473-a901-e898a29c11d7")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_THT.3dshapes/C_Disc_D7.0mm_W2.5mm_P5.00mm.step"
+		(model "${KICAD10_3DMODEL_DIR}/Capacitor_THT.3dshapes/C_Rect_L7.0mm_W2.5mm_P5.00mm.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -60837,14 +60837,14 @@
 			)
 		)
 	)
-	(footprint "Capacitor_THT:C_Disc_D7.0mm_W2.5mm_P5.00mm"
+	(footprint "Capacitor_THT:C_Rect_L7.0mm_W2.5mm_P5.00mm"
 		(layer "F.Cu")
 		(uuid "d320ee86-be75-4155-a3a7-e1d824a9610c")
 		(at 129.075 73.75)
-		(descr "C, Disc series, Radial, pin pitch=5.00mm, diameter*width=7*2.5mm^2, Capacitor, http://cdn-reichelt.de/documents/datenblatt/B300/DS_KERKO_TC.pdf")
-		(tags "C Disc series Radial pin pitch 5.00mm diameter 7mm width 2.5mm Capacitor")
+		(descr "C, Rect series, Radial, pin pitch=5.00mm, length*width=7*2.5mm^2, Capacitor")
+		(tags "C Rect series Radial pin pitch 5.00mm length 7mm width 2.5mm Capacitor")
 		(property "Reference" "C80"
-			(at 2.5 0 0)
+			(at 2.5 -2.5 0)
 			(layer "F.SilkS")
 			(uuid "d260aa2d-5a62-463d-919a-abc5c7abd6c7")
 			(effects
@@ -61005,7 +61005,7 @@
 			(uuid "5c1252c1-e35c-4259-87d3-a13124e5a807")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_THT.3dshapes/C_Disc_D7.0mm_W2.5mm_P5.00mm.step"
+		(model "${KICAD10_3DMODEL_DIR}/Capacitor_THT.3dshapes/C_Rect_L7.0mm_W2.5mm_P5.00mm.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -61939,14 +61939,14 @@
 			)
 		)
 	)
-	(footprint "Capacitor_THT:C_Disc_D7.0mm_W2.5mm_P5.00mm"
+	(footprint "Capacitor_THT:C_Rect_L7.0mm_W2.5mm_P5.00mm"
 		(layer "F.Cu")
 		(uuid "d6f75e23-bcd6-45fc-91af-a0156ba03902")
 		(at 193.4 136.2 -90)
-		(descr "C, Disc series, Radial, pin pitch=5.00mm, diameter*width=7*2.5mm^2, Capacitor, http://cdn-reichelt.de/documents/datenblatt/B300/DS_KERKO_TC.pdf")
-		(tags "C Disc series Radial pin pitch 5.00mm diameter 7mm width 2.5mm Capacitor")
+		(descr "C, Rect series, Radial, pin pitch=5.00mm, length*width=7*2.5mm^2, Capacitor")
+		(tags "C Rect series Radial pin pitch 5.00mm length 7mm width 2.5mm Capacitor")
 		(property "Reference" "C55"
-			(at -2.2 1.6 180)
+			(at 2.5 -2.5 90)
 			(layer "F.SilkS")
 			(uuid "8b2aa5cb-a979-4232-a668-3363cf693c3e")
 			(effects
@@ -62107,7 +62107,7 @@
 			(uuid "318e60f0-9ab0-4630-8370-de5bed8667ae")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_THT.3dshapes/C_Disc_D7.0mm_W2.5mm_P5.00mm.step"
+		(model "${KICAD10_3DMODEL_DIR}/Capacitor_THT.3dshapes/C_Rect_L7.0mm_W2.5mm_P5.00mm.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -62566,14 +62566,14 @@
 			)
 		)
 	)
-	(footprint "Capacitor_THT:C_Disc_D7.0mm_W2.5mm_P5.00mm"
+	(footprint "Capacitor_THT:C_Rect_L7.0mm_W2.5mm_P5.00mm"
 		(layer "F.Cu")
 		(uuid "d752c29c-37ba-42d6-bd26-712d13c1d528")
 		(at 168.65 60.2 180)
-		(descr "C, Disc series, Radial, pin pitch=5.00mm, diameter*width=7*2.5mm^2, Capacitor, http://cdn-reichelt.de/documents/datenblatt/B300/DS_KERKO_TC.pdf")
-		(tags "C Disc series Radial pin pitch 5.00mm diameter 7mm width 2.5mm Capacitor")
+		(descr "C, Rect series, Radial, pin pitch=5.00mm, length*width=7*2.5mm^2, Capacitor")
+		(tags "C Rect series Radial pin pitch 5.00mm length 7mm width 2.5mm Capacitor")
 		(property "Reference" "C58"
-			(at 2.5 0.05 0)
+			(at 2.5 -2.5 0)
 			(layer "F.SilkS")
 			(uuid "1784457b-e089-41bc-b05d-7c4b9ae9aae4")
 			(effects
@@ -62734,7 +62734,7 @@
 			(uuid "623342b2-84e4-44c8-8e5d-43649aebb9df")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_THT.3dshapes/C_Disc_D7.0mm_W2.5mm_P5.00mm.step"
+		(model "${KICAD10_3DMODEL_DIR}/Capacitor_THT.3dshapes/C_Rect_L7.0mm_W2.5mm_P5.00mm.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -75087,14 +75087,14 @@
 			)
 		)
 	)
-	(footprint "Capacitor_THT:C_Disc_D7.0mm_W2.5mm_P5.00mm"
+	(footprint "Capacitor_THT:C_Rect_L7.0mm_W2.5mm_P5.00mm"
 		(layer "F.Cu")
 		(uuid "fe724b50-b7c5-40f6-90c6-c92045cf4e04")
 		(at 173.55 98.1 90)
-		(descr "C, Disc series, Radial, pin pitch=5.00mm, diameter*width=7*2.5mm^2, Capacitor, http://cdn-reichelt.de/documents/datenblatt/B300/DS_KERKO_TC.pdf")
-		(tags "C Disc series Radial pin pitch 5.00mm diameter 7mm width 2.5mm Capacitor")
+		(descr "C, Rect series, Radial, pin pitch=5.00mm, length*width=7*2.5mm^2, Capacitor")
+		(tags "C Rect series Radial pin pitch 5.00mm length 7mm width 2.5mm Capacitor")
 		(property "Reference" "C88"
-			(at 2.6 0 90)
+			(at 2.5 -2.5 90)
 			(layer "F.SilkS")
 			(uuid "4b3add0a-f755-4888-b3ba-7151b7a6c40b")
 			(effects
@@ -75255,7 +75255,7 @@
 			(uuid "2c466145-4a2f-418a-a31f-e7ecc4453d5a")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_THT.3dshapes/C_Disc_D7.0mm_W2.5mm_P5.00mm.step"
+		(model "${KICAD10_3DMODEL_DIR}/Capacitor_THT.3dshapes/C_Rect_L7.0mm_W2.5mm_P5.00mm.step"
 			(offset
 				(xyz 0 0 0)
 			)

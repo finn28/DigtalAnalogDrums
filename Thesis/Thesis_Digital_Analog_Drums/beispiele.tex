@@ -1,0 +1,183 @@
+% !TEX root = beispiele.tex
+% Dieses Dokument zeigt kopierfertige LaTeX-Beispiele.
+% Es wird NICHT von main.tex eingebunden und aendert die Thesis-Gliederung nicht.
+% Zum Uebernehmen einen Block (z.B. figure-Umgebung) in ein Kapitel kopieren.
+\input{config/preamble}
+\hypersetup{pdftitle={LaTeX-Beispiele zur Bachelorarbeit}}
+
+\begin{document}
+\tableofcontents
+\clearpage
+
+\chapter{LaTeX-Bausteine zum Kopieren}
+\label{chap:latex-vorlagen}
+
+Die folgenden Beispiele zeigen typische Elemente einer technischen Arbeit.
+Die Bilder stammen zur Veranschaulichung aus der älteren Projektarbeit.
+Die Zahlen in den Beispieltabellen sind nur Platzhalter und stellen keine
+Messdaten der neuen Drum-Maschine dar.
+
+% ============================================================================
+\section{Ein einzelnes Bild}
+% Bilddateien im Projektverzeichnis images/ ablegen.
+% fig:-Labels sind beliebig, aber im gesamten Dokument eindeutig zu waehlen.
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=0.65\textwidth]{images/beispiele/ADSR.png}
+  \caption{Beispielabbildung einer Hüllkurve aus der früheren Arbeit}
+  \label{fig:beispiel-huellkurve}
+\end{figure}
+
+Der Verweis auf Abbildung~\ref{fig:beispiel-huellkurve} wird automatisch
+nummeriert. Die Bildunterschrift steht unter dem Bild.
+
+% ============================================================================
+\clearpage
+\section{Zwei Bilder nebeneinander}
+% Wie im alten Kapitel Platinendesign: subfigure + hfill.
+\begin{figure}[htbp]
+  \centering
+  \begin{subfigure}[t]{0.48\textwidth}
+    \centering
+    \includegraphics[width=\linewidth,height=5cm,keepaspectratio]{images/beispiele/PCBFront.PNG}
+    \caption{Oberseite}
+    \label{fig:beispiel-pcb-oben}
+  \end{subfigure}\hfill
+  \begin{subfigure}[t]{0.48\textwidth}
+    \centering
+    \includegraphics[width=\linewidth,height=5cm,keepaspectratio]{images/beispiele/PCBBack.PNG}
+    \caption{Unterseite}
+    \label{fig:beispiel-pcb-unten}
+  \end{subfigure}
+  \caption{Beispiel für zwei Teilabbildungen aus dem älteren PCB-Projekt}
+  \label{fig:beispiel-pcb-vergleich}
+\end{figure}
+
+Du kannst sowohl auf die gesamte Abbildung~\ref{fig:beispiel-pcb-vergleich}
+als auch auf die Teilabbildungen~\ref{fig:beispiel-pcb-oben} und
+\ref{fig:beispiel-pcb-unten} verweisen.
+
+% ============================================================================
+\section{Vergleichstabelle wie in der alten Arbeit}
+% tabular* verteilt die Spalten ueber die volle Textbreite.
+\begin{table}[htbp]
+  \centering
+  \caption{Beispielhafter Vergleich zweier DAC-Varianten (fiktive Werte)}
+  \label{tab:beispiel-dac-vergleich}
+  \begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}lcc@{}}
+    \toprule
+    Eigenschaft & Variante A & Variante B \\
+    \midrule
+    Auflösung & 12 Bit & 16 Bit \\
+    Kanäle & 4 & 8 \\
+    Ausgangsspannung & 0--5\,V & 0--10\,V \\
+    Schnittstelle & SPI & SPI \\
+    \bottomrule
+  \end{tabular*}
+\end{table}
+
+Die Nummer von Tabelle~\ref{tab:beispiel-dac-vergleich} passt sich an,
+wenn davor weitere Tabellen eingefügt werden. Tabellenüberschriften
+stehen üblicherweise über der Tabelle.
+
+% ============================================================================
+\clearpage
+\section{Tabelle mit automatischem Zeilenumbruch}
+% Eine X-Spalte ist fuer laengere Texte oft besser als l, c oder r.
+\begin{table}[htbp]
+  \centering
+  \caption{Beispielhafte Beschreibung digitaler Steuersignale}
+  \label{tab:beispiel-signale}
+  \begin{tabularx}{\textwidth}{@{}lXl@{}}
+    \toprule
+    Signal & Beschreibung & Pegel \\
+    \midrule
+    Trigger & Löst den zeitlichen Verlauf eines Klangerzeugers aus.
+      Der Beschreibungstext darf mehrere Zeilen lang sein. & 3,3\,V \\
+    SPI & Serielle Schnittstelle zur Übergabe neuer Parameterwerte. & digital \\
+    DAC-Ausgang & Analoge Steuerspannung für einen einstellbaren Parameter. & 0--5\,V \\
+    \bottomrule
+  \end{tabularx}
+\end{table}
+
+% ============================================================================
+\section{Lange Bauteilliste mit Seitenumbruch}
+% longtable bricht bei Bedarf automatisch ueber mehrere Seiten um.
+% Anders als table darf longtable nicht in einer table-Umgebung stehen.
+\begin{longtable}{@{}llrl@{}}
+  \caption{Beispiel einer Bauteilliste (fiktive Bestückung)}
+  \label{tab:beispiel-bom}\\
+  \toprule
+  Referenz & Bauteil & Anzahl & Wert bzw. Typ \\
+  \midrule
+  \endfirsthead
+  \caption[]{Bauteilliste (Fortsetzung)}\\
+  \toprule
+  Referenz & Bauteil & Anzahl & Wert bzw. Typ \\
+  \midrule
+  \endhead
+  \bottomrule
+  \endfoot
+  R1--R4 & Widerstand & 4 & 10\,k$\Omega$ \\
+  R5--R6 & Widerstand & 2 & 100\,k$\Omega$ \\
+  C1--C2 & Kondensator & 2 & 100\,nF \\
+  U1 & Transkonduktanzverstärker & 1 & LM13700 \\
+  U2 & Digital-Analog-Wandler & 1 & DAC8568 \\
+\end{longtable}
+
+% ============================================================================
+\section{Formeln mit Nummerierung und Verweis}
+% align nummeriert beide Zeilen getrennt. eqref setzt runde Klammern.
+Für einen einfachen RC-Entladevorgang gilt beispielhaft:
+\begin{align}
+  \tau &= R\,C \label{eq:beispiel-zeitkonstante}\\
+  U_C(t) &= U_0\,\mathrm{e}^{-t/\tau}. \label{eq:beispiel-entladung}
+\end{align}
+
+Mit $R=100\,\mathrm{k}\Omega$ und $C=1\,\mathrm{\mu F}$ ergibt sich
+$\tau=100\,\mathrm{ms}$. Das Einsetzen von
+Gleichung~\eqref{eq:beispiel-zeitkonstante} in
+Gleichung~\eqref{eq:beispiel-entladung} beschreibt den Verlauf.
+
+% ============================================================================
+\section{Quellcode mit Zeilennummern}
+% Quellcode ohne mathematische Auswertung. Das Beispiel sendet noch keine
+% echten SPI-Frames an einen bestimmten DAC.
+\begin{lstlisting}[language=C++,caption={Beispiel einer 16-Bit-Skalierung},label={lst:beispiel-dac}]
+#include <cstdint>
+
+uint16_t voltageToCode(float voltage) {
+  constexpr float fullScale = 5.0f;
+  if (voltage < 0.0f) voltage = 0.0f;
+  if (voltage > fullScale) voltage = fullScale;
+  return static_cast<uint16_t>(voltage / fullScale * 65535.0f + 0.5f);
+}
+\end{lstlisting}
+
+Listing~\ref{lst:beispiel-dac} zeigt, wie ein Wert für einen
+16-Bit-Wandler skaliert werden kann; Protokolldetails fehlen bewusst.
+
+% ============================================================================
+\section{Listen, Quellen und Querverweise}
+
+Eine einfache Aufzählung:
+\begin{itemize}
+  \item Analoge Klangerzeugung
+  \item Digitale Einstellung der Parameter
+  \item Speicherung und Modulation von Klangparametern
+\end{itemize}
+
+Eine nummerierte Liste:
+\begin{enumerate}
+  \item Schaltung entwerfen
+  \item Leiterplatte fertigen und bestücken
+  \item Funktionen prüfen und Messwerte auswerten
+\end{enumerate}
+
+Eine Quellenangabe wird mit \verb|\cite{lm13700}| erzeugt.
+Hier ist ein beispielhafter Verweis auf das Datenblatt des LM13700~\cite{lm13700}.
+Die Einträge sind in der Datei \texttt{bibliography.bib} im Verzeichnis
+\texttt{content/backmatter/} gespeichert.
+
+\ThesisPrintBibliography
+\end{document}

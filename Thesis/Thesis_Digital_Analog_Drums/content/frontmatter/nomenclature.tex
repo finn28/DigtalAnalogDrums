@@ -1,0 +1,58 @@
+% !TEX root = ../../main.tex
+% Formelzeichen und Abkuerzungen: Beispielwerte an den tatsaechlichen Text anpassen.
+% Das Verzeichnis wird nach dem Inhaltsverzeichnis und vor Kapitel 1 ausgegeben.
+\addchap{Verzeichnis der Formelzeichen und Abkürzungen}
+\label{chap:nomenclature}
+\begingroup
+\small
+\setstretch{1.0}
+\setlength{\tabcolsep}{4pt}
+\renewcommand{\arraystretch}{1.05}
+% Zweispaltige Anordnung, damit das gesamte Verzeichnis auf eine Seite passt.
+\newcommand{\NomTitle}[1]{\par\medskip\noindent\textbf{\large #1}\par\nobreak\smallskip}
+\newcommand{\NomSubtitle}[1]{\par\smallskip\noindent\textbf{#1}\par\nobreak\smallskip}
+
+\NomTitle{Formelzeichen}
+\noindent\begin{tabularx}{\linewidth}{@{}p{2.3cm}p{2cm}>{\raggedright\arraybackslash}X@{}}
+  \toprule
+  \textbf{Zeichen} & \textbf{Einheit} & \textbf{Bedeutung} \\
+  \midrule
+  $C$ & F & Kapazität \\
+  $f$ & Hz & Frequenz \\
+  $I_{\mathrm{abc}}$ & A & Steuerstrom eines OTA \\
+  $R$ & $\Omega$ & Widerstand \\
+  $t$ & s & Zeit \\
+  $U_C$ & V & Kondensatorspannung \\
+  $U_{\mathrm{DAC}}$ & V & Steuerspannung am DAC-Ausgang \\
+  $U_{\mathrm{out}}$ & V & Ausgangsspannung \\
+  \bottomrule
+\end{tabularx}
+
+\NomTitle{Indizes}
+\noindent\begin{tabularx}{\linewidth}{@{}p{1.6cm}>{\raggedright\arraybackslash}X@{}}
+  \toprule
+  \textbf{Index} & \textbf{Bedeutung} \\
+  \midrule
+  $\mathrm{in}$ & Eingang \\
+  $\mathrm{out}$ & Ausgang \\
+  $\mathrm{ref}$ & Referenz \\
+  \bottomrule
+\end{tabularx}
+
+\NomTitle{Abkürzungen}
+\noindent\begin{tabularx}{\linewidth}{@{}p{2.1cm}>{\raggedright\arraybackslash}X@{}}
+  \toprule
+  \textbf{Abkürzung} & \textbf{Bedeutung} \\
+  \midrule
+  ADC & Analog-Digital-Wandler \\
+  DAC & Digital-Analog-Wandler \\
+  GPIO & General Purpose Input/Output \\
+  KI & Künstliche Intelligenz \\
+  MCU & Mikrocontroller \\
+  OTA & Operational Transconductance Amplifier \\
+  PCB & Printed Circuit Board (Leiterplatte) \\
+  SPI & Serial Peripheral Interface \\
+  VCA & Voltage Controlled Amplifier \\
+  \bottomrule
+\end{tabularx}
+\endgroup

@@ -1,0 +1,118 @@
+% Dokumentlayout aus der bisherigen Projektarbeit, technisch verschlankt.
+% Original: KOMA-Script, A4, 12 pt, 1,5-zeilig, Seitenraender 3/2/2/4,5 cm.
+\documentclass[
+    12pt,
+    paper=a4,
+    parskip=half,
+    titlepage,
+    numbers=noenddot,
+    listof=totoc
+]{scrreprt}
+
+\input{config/metadata}
+
+% Deutsche Sprache, Schrift und Satz
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+% Babel 2026: 'german' ist die aktuelle Rechtschreibung; 'ngerman' ist im
+% modernen ini-Modus nicht mehr gueltig (z. B. in MiKTeX 26.2).
+\usepackage[provide=*,main=german]{babel}
+\usepackage{csquotes}
+\usepackage{microtype}
+
+% Formeln und technische Einheiten
+\usepackage{amsmath,amssymb}
+\IfFileExists{siunitx.sty}{%
+  \usepackage{siunitx}
+  \sisetup{locale=DE,per-mode=symbol}
+}{}%
+
+% Abbildungen, Tabellen, Code
+\usepackage{graphicx}
+\usepackage[table]{xcolor}
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{longtable}
+\usepackage{float}
+\usepackage{caption}
+\usepackage{subcaption}
+\usepackage{listings}
+% Gut lesbarer Quellcode im Stil der alten Arbeit.
+\definecolor{codegreen}{rgb}{0.00,0.45,0.10}
+\definecolor{codegray}{rgb}{0.40,0.40,0.40}
+\definecolor{codeback}{rgb}{0.97,0.97,0.96}
+\lstdefinestyle{thesiscode}{
+  backgroundcolor=\color{codeback},
+  commentstyle=\color{codegreen},
+  keywordstyle=\color{blue!65!black},
+  stringstyle=\color{red!50!black},
+  basicstyle=\ttfamily\footnotesize,
+  numbers=left,
+  numberstyle=\tiny\color{codegray},
+  numbersep=6pt,
+  frame=single,
+  rulecolor=\color{black!20},
+  breaklines=true,
+  showstringspaces=false,
+  tabsize=2,
+  captionpos=b
+}
+\lstset{style=thesiscode}
+
+% Seitenlayout aus dem Original
+\usepackage{geometry}
+\geometry{left=3.0cm,right=2.0cm,top=2.0cm,bottom=4.5cm}
+\usepackage{setspace}
+\onehalfspacing
+\setlength{\parindent}{0pt}
+\raggedbottom
+\setkomafont{chapter}{\bfseries\huge\rmfamily}
+\setkomafont{sectioning}{\bfseries\rmfamily}
+
+% Kopf-/Fusszeilen: alte Struktur, aktualisierte Angaben.
+\usepackage[automark,markcase=ignoreuppercase]{scrlayer-scrpage}
+\clearpairofpagestyles
+\pagestyle{scrheadings}
+\renewcommand{\chapterpagestyle}{scrheadings}
+\automark[chapter]{chapter}
+\ihead{Bachelorarbeit}
+\ohead{\pagemark}
+\ifoot{\ThesisAutor}
+\ofoot{Matrikel-Nr.: \ThesisMatrikelnummer}
+\cfoot{}
+\KOMAoptions{footsepline=true,headsepline=false}
+
+% Verweise und durchsuchbares PDF
+\usepackage[plainpages=false,pdfpagelabels=true]{hyperref}
+\hypersetup{
+  unicode=true,
+  colorlinks=true,
+  linkcolor=black,
+  citecolor=black,
+  urlcolor=blue,
+  pdftitle={\ThesisTitel},
+  pdfauthor={\ThesisAutor},
+  pdfsubject={Bachelorarbeit},
+  pdfkeywords={Mixed-Signal, analoge Klangerzeuger, digitale Steuerung}
+}
+
+% Falls biblatex installiert ist, wie in der alten Arbeit Biber nutzen;
+% andernfalls auf klassisches BibTeX zurueckfallen.
+\IfFileExists{biblatex.sty}{%
+  \usepackage[backend=biber,style=numeric,sorting=none]{biblatex}
+  \addbibresource{content/backmatter/bibliography.bib}
+  \newcommand{\ThesisPrintBibliography}{%
+    \nocite{*}%
+    \printbibliography[heading=bibintoc,title={Literaturverzeichnis}]%
+  }
+}{%
+  \newcommand{\ThesisPrintBibliography}{%
+    \nocite{*}%
+    \cleardoublepage
+    \addcontentsline{toc}{chapter}{Literaturverzeichnis}%
+    \renewcommand{\bibname}{Literaturverzeichnis}%
+    \bibliographystyle{unsrt}%
+    \bibliography{content/backmatter/bibliography}%
+  }
+}

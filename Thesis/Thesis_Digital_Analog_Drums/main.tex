@@ -1,0 +1,40 @@
+% !TEX root = main.tex
+% Bachelorarbeits-Vorlage auf Basis der bisherigen LaTeX-Projektarbeit.
+\input{config/preamble}
+
+\begin{document}
+
+% Vorspann
+\pagenumbering{roman}
+\input{content/frontmatter/title}
+\cleardoublepage
+\pdfbookmark[1]{\contentsname}{toc}
+\tableofcontents
+% Bei Bedarf spaeter einkommentieren:
+% \listoffigures     % Abbildungsverzeichnis
+% \listoftables      % Tabellenverzeichnis
+\cleardoublepage
+\input{content/frontmatter/nomenclature}
+\cleardoublepage
+
+% Hauptteil: Gliederung aus dem Thesis-Proposal vom 25.11.2026
+\pagenumbering{arabic}
+\input{content/mainmatter/01_Einleitung}
+\input{content/mainmatter/02_Aufbau}
+\input{content/mainmatter/03_Technischer_Hintergrund}
+\input{content/mainmatter/04_Auswahl_der_Komponenten}
+\input{content/mainmatter/05_Schaltplanentwurf}
+\input{content/mainmatter/06_Platinendesign}
+\input{content/mainmatter/07_Softwareentwurf}
+\input{content/mainmatter/08_Charakterisierung}
+\input{content/mainmatter/09_Zusammenfassung_und_Ausblick}
+
+% Erste Literatur aus dem Proposal; vor Abgabe nur tatsaechlich zitierte Quellen.
+\ThesisPrintBibliography
+
+% Anhang
+\appendix
+\input{content/backmatter/anhang}
+\input{content/backmatter/latex_beispiele} % Schreibhilfe; vor Abgabe entfernen.
+
+\end{document}
