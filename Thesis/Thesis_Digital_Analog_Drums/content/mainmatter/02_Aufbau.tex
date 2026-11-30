@@ -57,7 +57,8 @@ Das Dreieckssignal vom Hauptoszillator wird zudem noch mit einer Schaltung in ei
 
 Um eine Kick Drum zu synthetisieren wird das Sinussignal benötigt. 
 Dies wird über ein VCA mit einer Hüllkurve in der Lautstärke moduliert. 
-Die Hüllkurve besitzt eine sehr kurze Anstiegszeit und eine variable einstellbare Abklingzeit.
+Die Hüllkurve besitzt eine sehr kurze Anstiegszeit und eine variable einstellbare Abklingzeit,
+um den Lautstärkeverlauf einer Trommel zu simulieren.
 Da beim Schlagen einer Trommel sich das Fell beim Schlag spannt 
 und dadurch kurzzeitig ein höherer Ton entsteht, wird in der Schaltung eine weitere Hüllkurve generiert,
 die dieses Verhalten simulieren soll.
@@ -95,7 +96,7 @@ Alle Parameter der FM Drum werden in folgender Tabelle veranschaulicht.
     Shape & verändert die Oscillatorwellenform von Dreieck über Sinus bis zu Rechteckwelle & --  \\
     Decay & Abklingzeit der FM Drum Hüllkurve & \qtyrange{10}{500}{\milli\second}  \\
     Pitchbenddecay & Abklingzeit der Pitchbend Hüllkurve & \qtyrange{10}{500}{\milli\second} \\
-    Pitchbendlevel & gibt an, mit welcher Intensität die Hüllkurve die Tonhöhe verändert  & --  \\
+    Pitchbendlevel & gibt an, mit welcher Intensität die Hüllkurve die Tonhöhe verändert  & \qtyrange{0}{100}{\percent}  \\
     FM Pitch & ändert die Frequenz für Frequenzmodulation  & \qtyrange{3}{100}{\hertz}  \\  
     \bottomrule
   \end{tabularx}
@@ -108,15 +109,31 @@ Alle Parameter der FM Drum werden in folgender Tabelle veranschaulicht.
 \subsection{Hi-Hat}
 \label{subsec:hi-hat-parameter}
 
+Auf der Abbildung~\ref{fig:aufbau-hihat} ist der Aufbau der Hi-Hat dargestellt.
+
 \begin{figure}[htbp]
   \centering
   \includegraphics[width=0.65\textwidth]{images/HiHat.PNG}
-  \caption{Aufbau der Hi-Hat}
+  \caption[Aufbau der Hi-Hat]{
+        Aufbau der Hi-Hat.
+        Unverändert übernommen aus \protect\cite{erica_hihat}.
+    }
   \label{fig:aufbau-hihat}
 \end{figure}
 
-Der Verweis auf Abbildung~\ref{fig:aufbau-hihat} wird automatisch
-nummeriert. Die Bildunterschrift steht unter dem Bild.
+Das metallische Rauschen wird von sechs Rechtecksignalen aus unterschiedlichen Frequenzen gemischt.
+Alle Oszillatoren können dabei gleichzeitig in Ihrer Frequenz verändert werden.
+Dieses Signal geht durch einen Bandpassfilter mit Resonanz. 
+Durch Verschieben der Grenzfrequenz von dem Filter können unterschiedliche Klangfarben der Hi-Hat erzeugt werden.
+Anschließend wird das Signal über einen VCA und einer Hüllkurve in einen perkussiven Schlag geformt.
+Die Hüllkurve hat eine kurze Anstiegszeit und eine variable einstellbare Abklingzeit. 
+Das Besondere an dieser Hüllkurve ist, dass diese nicht direkt auf null zurückgeht, 
+sondern auf einen einstellbaren Endwert. Dies simuliert offene Hi-Hats, die lange nachhallen.
+Der VCA fügt dem Signal dabei eine charakteristische hörbare Verzerrung hinzu.
+Zum Schluss werden mit einem statischen Hochpassfilter die Tiefen Frequenzen gedämpft.
+
+In der folgenden Tabelle sind alle Parameter der Hi-Hat aufgelistet.
+
 
 \begin{table}[H]
   \centering
@@ -126,27 +143,31 @@ nummeriert. Die Bildunterschrift steht unter dem Bild.
     \textbf{Bereich}\\
     \midrule
     Pitch & verändert die Tonhöhe der Oszillatoren & --  \\
-    Tone & verändert die Klangfarbe der Hi-Hat & --  \\
+    Tone & verändert die Klangfarbe der Hi-Hat & \qtyrange{4}{7}{\kilo\hertz}  \\
     Deacy & Abklingzeit der Hi-Hat Hüllkurve & \qtyrange{10}{500}{\milli\second}  \\
     Open & gibt an, auf welche Restlautstärke die Hüllkurve zurückgeht & \qtyrange{0}{100}{\percent}  \\
     \bottomrule
   \end{tabularx}
-  \caption{Parameter der Hi-Hat (Arbeitsvorlage)}
+  \caption{Parameter der Hi-Hat}
   \label{tab:parameter-hi-hat}
 \end{table}
 
 \subsection{Snaredrum}
 \label{subsec:snare-drum-parameter}
 
+In der Abbildung~\ref{fig:aufbau-Snaredrum} ist der Signalfluss in der Snaredrum dargestellt.
+
 \begin{figure}[htbp]
   \centering
   \includegraphics[width=0.65\textwidth]{images/Snaredrum.PNG}
-  \caption{Aufbau der Snaredrum}
+  \caption[Aufbau der Snaredrum]{
+        Aufbau der Snaredrum.
+        Unverändert übernommen aus \protect\cite{erica_snare}.
+    }
   \label{fig:aufbau-Snaredrum}
 \end{figure}
 
-Der Verweis auf Abbildung~\ref{fig:beispiel-huellkurve} wird automatisch
-nummeriert. Die Bildunterschrift steht unter dem Bild.
+Für die Snaredrum  
 
 \begin{table}[H]
   \centering
@@ -157,11 +178,11 @@ nummeriert. Die Bildunterschrift steht unter dem Bild.
     \midrule
     Noise Decay & Abklingzeit der Noise Hüllkurve & \qtyrange{10}{500}{\milli\second}  \\
     Drum Decay & Abklingzeit der Drum Hüllkurve & \qtyrange{10}{500}{\milli\second}  \\
-    Drum Pitch 3 & Tonhöhe der Drum & \qtyrange{30}{250}{\hertz}  \\
+    Drum Pitch & Tonhöhe der Drum & \qtyrange{30}{250}{\hertz}  \\
     Drum Attack Pitch ENV & Attack Zeit von der Pitch Hüllkurve  & \qtyrange{2}{30}{\milli\second}  \\
     Drum VCA & Lautstärke der Drum & \qtyrange{0}{100}{\percent}  \\
     \bottomrule
   \end{tabularx}
-  \caption{Parameter der Snare Drum (Arbeitsvorlage)}
+  \caption{Parameter der Snare Drum}
   \label{tab:parameter-snare-drum}
 \end{table}

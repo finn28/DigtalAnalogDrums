@@ -1,0 +1,77 @@
+% Aus Controller.csv erzeugte Kurzfassung; Referenzen stehen in der KiCad-Stückliste.
+% In content/backmatter/anhang.tex unter \section{Bauteilliste} einbinden:
+% \input{content/backmatter/Bauteilliste_Controllerplatine_Kompakt}
+\subsection{Controllerplatine}
+\label{sec:bom-controller-kompakt}
+\begingroup
+\small
+\setstretch{1}
+\setlength{\tabcolsep}{5pt}
+\renewcommand{\arraystretch}{1.06}
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{4.6cm}>{\raggedright\arraybackslash}p{8.5cm}r@{}}
+\toprule
+\textbf{Wert / Typ} & \textbf{Bauform} & \textbf{Anzahl}\\
+\midrule
+\endfirsthead
+\caption[]{Bauteilliste der Controllerplatine (Fortsetzung)}\\
+\toprule
+\textbf{Wert / Typ} & \textbf{Bauform} & \textbf{Anzahl}\\
+\midrule
+\endhead
+\midrule
+\multicolumn{3}{r}{\footnotesize Fortsetzung auf der nächsten Seite}\\
+\endfoot
+\bottomrule
+\endlastfoot
+\addlinespace[0.35em]
+\multicolumn{3}{@{}l}{\textbf{Kondensatoren (25 Stk.)}}\\
+\addlinespace[0.1em]
+$150\,\mathrm{nF}$ & 0805 (SMD) & 3 \\
+$1\,\mu\mathrm{F}$ & 0805 (SMD) & 3 \\
+$47\,\mu\mathrm{F}$ & SMD-Elko, $5\times5{,}9$ mm & 6 \\
+$10\,\mu\mathrm{F}$ & SMD-Elko, $5\times5{,}9$ mm & 4 \\
+$1\,\mathrm{nF}$ & 0805 (SMD) & 1 \\
+$1000\,\mu\mathrm{F}$ & SMD-Elko, $8\times6{,}9$ mm & 1 \\
+$100\,\mathrm{nF}$ & 0402 (SMD) & 5 \\
+$3{,}3\,\mu\mathrm{F}$ & 0805 (SMD) & 2 \\
+\addlinespace[0.35em]
+\multicolumn{3}{@{}l}{\textbf{Steckverbinder (15 Stk.)}}\\
+\addlinespace[0.1em]
+Conn\_01x15 & SMD-Steckverbinder, 15-polig & 2 \\
+Conn\_02x05\_Odd\_Even & IDC-Stiftleiste 2x05, RM 2,54 mm & 1 \\
+Conn\_01x08 & SMD-Steckverbinder, 8-polig & 2 \\
+Screw\_Terminal\_01x02 & Schraubklemme 2-polig, RM 7,5 mm & 1 \\
+Conn\_01x02 & Stiftleiste 1x02, RM 2,54 mm & 7 \\
+Conn\_01x19 & SMD-Steckverbinder, 19-polig & 2 \\
+\addlinespace[0.35em]
+\multicolumn{3}{@{}l}{\textbf{Induktivitäten (1 Stk.)}}\\
+\addlinespace[0.1em]
+$100\,\mu\mathrm{H}$ & Würth MAPI-5020 (SMD) & 1 \\
+\addlinespace[0.35em]
+\multicolumn{3}{@{}l}{\textbf{Widerstände (14 Stk.)}}\\
+\addlinespace[0.1em]
+$10\,\Omega$ & 2512 (SMD) & 1 \\
+$10\,\mathrm{k}\Omega$ & 0805 (SMD) & 2 \\
+$47\,\Omega$ & 0805 (SMD) & 6 \\
+$100\,\mathrm{k}\Omega$ & 0805 (SMD) & 5 \\
+\addlinespace[0.35em]
+\multicolumn{3}{@{}l}{\textbf{ICs und Module (10 Stk.)}}\\
+\addlinespace[0.1em]
+DAC8568ICPWR & TSSOP-16 (SMD) & 3 \\
+SC1631\_Pico2\_THT & Pico 2, SMD-Footprint & 1 \\
+AMS1117-5.0 & SOT-223-3 (SMD) & 1 \\
+74HCT245 & SO-20 (SMD) & 2 \\
+RAC10-12DK & RECOM RAC20-xxDK (THT) & 1 \\
+R-78B3.3-2.0 & RECOM R-78B-2.0 (THT) & 1 \\
+MCP1781-5002H/DC & SOT-223-5 (SMD) & 1 \\
+\midrule
+\multicolumn{2}{r}{\textbf{Gesamt}} & \textbf{65}\\
+\caption{Zusammengefasste Bauteilliste der Controllerplatine}\label{tab:bom-controller-kompakt}\\
+\end{longtable}
+\endgroup
+
+\noindent\emph{Hinweis:} Die Einzelreferenzen sind in der KiCad-Stückliste enthalten.
+
+\noindent\emph{Prüfhinweis:} U6 ist als RAC10-12DK bezeichnet,
+verwendet jedoch einen RAC20-xxDK-Footprint. Abmessungen und
+Pinbelegung sind vor der Fertigung zu überprüfen.

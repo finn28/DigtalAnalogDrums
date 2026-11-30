@@ -5296,7 +5296,7 @@
 			(uuid "a9dd507d-4edf-46a2-b596-b3d59d349343")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Package_SO.3dshapes/SO-20_5.3x12.6mm_P1.27mm.step"
+		(model "${KIPRJMOD}/3dmodels/SO-20_5.3x12.6mm_P1.27mm_approx.wrl"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -11182,7 +11182,7 @@
 			(uuid "92f86da9-677f-4fbc-83cd-d8a1c173d7f2")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Converter_DCDC.3dshapes/Converter_ACDC_Recom_RAC20-xxDK_THT.step"
+		(model "${KIPRJMOD}/3dmodels/RAC10_12DK_approx.wrl"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -12274,6 +12274,17 @@
 			(uuid "a86cb0eb-2d00-4385-90ac-7f604e684870")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/3dmodels/MCP1781_N7X_SOT2235.wrl"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 180)
+			)
+		)
 	)
 	(footprint "Library:Pico2_SC1631_SMD_HandSolder"
 		(layer "F.Cu")
@@ -12860,6 +12871,17 @@
 			(uuid "65d2c64e-ae59-47b8-bf48-689affec227b")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/3dmodels/Pico2_SC1631_SMD.wrl"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 180)
+			)
+		)
 	)
 	(footprint "Capacitor_SMD:CP_Elec_5x5.9"
 		(layer "F.Cu")
@@ -14247,7 +14269,7 @@
 			(uuid "5d64c710-f4da-4d5b-8204-e910ed2c6761")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Package_SO.3dshapes/SO-20_5.3x12.6mm_P1.27mm.step"
+		(model "${KIPRJMOD}/3dmodels/SO-20_5.3x12.6mm_P1.27mm_approx.wrl"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -14956,7 +14978,7 @@
 			(uuid "a3d0c396-c302-4a2a-a8dd-75e50c46a6fe")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/TerminalBlock_RND.3dshapes/TerminalBlock_RND_205-00067_1x02_P7.50mm_Horizontal.step"
+		(model "${KIPRJMOD}/3dmodels/TerminalBlock_RND_205_00067_approx.wrl"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -18752,17 +18774,6 @@
 		(effects
 			(font
 				(size 0.85 0.85)
-				(thickness 0.17)
-			)
-		)
-	)
-	(gr_text "J1/F + J2/B"
-		(at 134 57 0)
-		(layer "Dwgs.User")
-		(uuid "18d4a08f-9c35-4430-9d69-c878a08e84fe")
-		(effects
-			(font
-				(size 0.9 0.9)
 				(thickness 0.17)
 			)
 		)

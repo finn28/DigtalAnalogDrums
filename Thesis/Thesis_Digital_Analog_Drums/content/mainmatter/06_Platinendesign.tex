@@ -14,63 +14,70 @@ oder ausgetauscht werden können.
 Weiterhin hat es den Vorteil, das bei dem Platinenhersteller JLCPCB Platinen 
 kleiner als \qty{10}{\centi\metre} $\times$ \qty{10}{\centi\metre} günstiger sind als eine große. 
 
+In der Abbildung~\ref{fig:platinen-gerendert} sind gerenderte Bilder von KiCad zu erkennen.
+
+\begin{figure}[htbp]
+  \centering
+  \begin{subfigure}[t]{0.48\textwidth}
+    \centering
+    \includegraphics[width=\linewidth,height=6cm,keepaspectratio]{images/Controller_render.png}
+    \caption{Steuerungsplatine}
+    \label{fig:steuerungsplatine-gerendert}
+  \end{subfigure}\hfill
+  \begin{subfigure}[t]{0.48\textwidth}
+    \centering
+    \includegraphics[width=\linewidth,height=6cm,keepaspectratio]{images/Drums_render.png}
+    \caption{Klangerzeugerplatine}
+    \label{fig:klangerzeugerplatine-gerendert}
+  \end{subfigure}
+  \caption{gerenderte Platinen von KiCad}
+  \label{fig:platinen-gerendert}
+\end{figure}
+
+
+
+
 \section{Entwurf der Steuerungsplatine}
 \label{sec:steuerungsplatine}
 
+
 \begin{figure}[htbp]
+  \centering
+  \begin{subfigure}[t]{0.48\textwidth}
     \centering
-    \begin{subfigure}[t]{0.48\textwidth}
-        \centering
-        \includegraphics[
-            width=\linewidth,
-            height=6cm,
-            keepaspectratio
-        ]{images/Steuerungsplatine_top.PNG}
-        \caption{Oberseite (F.Cu)}
-        \label{fig:pcb-fcu}
-    \end{subfigure}
-    \hfill
-    \begin{subfigure}[t]{0.48\textwidth}
-        \centering
-        \includegraphics[
-            width=\linewidth,
-            height=6cm,
-            keepaspectratio
-        ]{images/Steuerungsplatine_bot.PNG}
-        \caption{Unterseite (B.Cu)}
-        \label{fig:pcb-bcu}
-    \end{subfigure}
-
-    \par\medskip
-
-    \begin{subfigure}[t]{0.48\textwidth}
-        \centering
-        \includegraphics[
-            width=\linewidth,
-            height=6cm,
-            keepaspectratio
-        ]{images/Steuerungsplatine_in1.PNG}
-        \caption{Innenlage 1 (In1.Cu)}
-        \label{fig:pcb-in1}
-    \end{subfigure}
-    \hfill
-    % Layer 4: Bottom Layer
-    \begin{subfigure}[t]{0.48\textwidth}
-        \centering
-        \includegraphics[
-            width=\linewidth,
-            height=6cm,
-            keepaspectratio
-        ]{images/Steuerungsplatine_in2.PNG}
-        \caption{Innenlage 2 (In2.Cu)}
-        \label{fig:pcb-in2}
-    \end{subfigure}
-
-    \caption{Darstellung der vier Kupferlagen
-    der entwickelten Leiterplatte}
-    \label{fig:pcb-layer}
-
+    \includegraphics[width=\linewidth,height=6cm,keepaspectratio]{images/Steuerungsplatine_oben.png}
+    \caption{Oberes Lagenpaar}
+    \label{fig:oberes-lagenpaar}
+  \end{subfigure}\hfill
+  \begin{subfigure}[t]{0.48\textwidth}
+    \centering
+    \includegraphics[width=\linewidth,height=6cm,keepaspectratio]{images/Steuerungsplatine_unten.png}
+    \caption{Unteres Lagenpaar}
+    \label{fig:unteres-lagenpaar}
+  \end{subfigure}
+  \caption{Kupferlagen der Steuerungsplatine}
+  \label{fig:kupferlagen-steuerungsplatine}
 \end{figure}
+
 
 \section{Entwurf der Klangerzeugerplatine}
 \label{sec:klangerzeugerplatine}
+
+
+\begin{figure}[htbp]
+  \centering
+  \begin{subfigure}[t]{0.48\textwidth}
+    \centering
+    \includegraphics[width=\linewidth,height=6cm,keepaspectratio]{images/Klangerzeuger_oben.png}
+    \caption{Oberes Lagenpaar}
+    \label{fig:oberes-lagenpaar}
+  \end{subfigure}\hfill
+  \begin{subfigure}[t]{0.48\textwidth}
+    \centering
+    \includegraphics[width=\linewidth,height=6cm,keepaspectratio]{images/Klangerzeuger_unten.png}
+    \caption{Unteres Lagenpaar}
+    \label{fig:unteres-lagenpaar}
+  \end{subfigure}
+  \caption{Kupferlagen der Klangerzeugerplatine}
+  \label{fig:kupferlagen-klangerzeugerplatine}
+\end{figure}
