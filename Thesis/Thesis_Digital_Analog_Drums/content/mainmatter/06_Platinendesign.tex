@@ -40,6 +40,7 @@ In der Abbildung~\ref{fig:platinen-gerendert} sind gerenderte Bilder von KiCad z
 \section{Entwurf der Steuerungsplatine}
 \label{sec:steuerungsplatine}
 
+Die Platine besteht aus insgesamt vier Kupferlagen. Die Kupferlagen wie folgt aufgeteilt:
 
 \begin{figure}[htbp]
   \centering
@@ -58,6 +59,40 @@ In der Abbildung~\ref{fig:platinen-gerendert} sind gerenderte Bilder von KiCad z
   \caption{Kupferlagen der Steuerungsplatine}
   \label{fig:kupferlagen-steuerungsplatine}
 \end{figure}
+
+\begin{table}[htbp]
+    \centering
+    \small
+    \begin{tabularx}{\textwidth}{l l X}
+        \toprule
+        \textbf{Lage} & \textbf{Bezeichnung} & \textbf{Funktion} \\
+        \midrule
+        L1 & \texttt{F.Cu} &
+        Signalführung der digitalen Steuer- und
+        Kommunikationsleitungen, insbesondere der SPI-Signale.
+        Freie Bereiche werden als Masseflächen ausgeführt. \\
+
+        L2 & \texttt{In1.Cu} &
+        Weitgehend zusammenhängende Massefläche zur
+        Bereitstellung niederimpedanter Rückstrompfade.
+        Im Netzspannungsbereich ist die Kupferfläche ausgespart. \\
+
+        L3 & \texttt{In2.Cu} &
+        Verteilung der Versorgungsspannungen über getrennte
+        Kupferflächen für $+3{,}3\,\mathrm{V}$,
+        $+5\,\mathrm{V}$, $+5\,\mathrm{V_A}$
+        sowie $\pm 12\,\mathrm{V}$. \\
+
+        L4 & \texttt{B.Cu} &
+        Ergänzende Signalführung und Verbindungen der
+        Versorgungsschaltungen. Freie Bereiche werden als
+        Masseflächen ausgeführt, wobei der Netzspannungsbereich
+        entsprechend ausgespart bleibt. \\
+        \bottomrule
+    \end{tabularx}
+    \caption{Lagenaufbau der Steuerungsplatine}
+    \label{tab:lagen_steuerung}
+\end{table}
 
 
 \section{Entwurf der Klangerzeugerplatine}
@@ -81,3 +116,33 @@ In der Abbildung~\ref{fig:platinen-gerendert} sind gerenderte Bilder von KiCad z
   \caption{Kupferlagen der Klangerzeugerplatine}
   \label{fig:kupferlagen-klangerzeugerplatine}
 \end{figure}
+
+\begin{table}[htbp]
+    \centering
+    \small
+    \begin{tabularx}{\textwidth}{l l X}
+        \toprule
+        \textbf{Lage} & \textbf{Bezeichnung} & \textbf{Funktion} \\
+        \midrule
+        L1 & \texttt{F.Cu} &
+        Signalführung der analogen Audiosignale und Steuerspannungen
+        sowie Anbindung der oberseitigen Bauteile.
+        Freie Bereiche werden als Masseflächen ausgeführt. \\
+
+        L2 & \texttt{In1.Cu} &
+        Möglichst durchgehende Massefläche zur Bereitstellung
+        niederimpedanter Rückstrompfade. \\
+
+        L3 & \texttt{In2.Cu} &
+        Zweite Massefläche zur niederimpedanten Masseverteilung
+        und zur Abschirmung der Signalleitungen. \\
+
+        L4 & \texttt{B.Cu} &
+        Verteilung der Versorgungsspannungen und ergänzende
+        Signalführung. Freie Bereiche werden ebenfalls
+        als Masseflächen ausgeführt. \\
+        \bottomrule
+    \end{tabularx}
+    \caption{Lagenaufbau der Klangerzeugerplatine}
+    \label{tab:lagen_klangerzeuger}
+\end{table}
