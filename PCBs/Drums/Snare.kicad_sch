@@ -5373,7 +5373,7 @@
 	)
 	(wire
 		(pts
-			(xy 176.022 47.752) (xy 176.022 63.754)
+			(xy 176.022 47.752) (xy 176.022 48.768)
 		)
 		(stroke
 			(width 0)
@@ -5530,6 +5530,16 @@
 			(type default)
 		)
 		(uuid "261dd944-1658-4e29-81c0-4c59ac52270c")
+	)
+	(wire
+		(pts
+			(xy 176.022 56.388) (xy 176.022 63.754)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "26abc4b1-d012-468e-944e-d6b6e428ea66")
 	)
 	(wire
 		(pts
@@ -16501,6 +16511,87 @@
 				(path "/8f1c9fae-ffff-4d18-abdc-f189175dddcd/62821759-a434-4d72-9992-4595001eb1cc"
 					(reference "U21")
 					(unit 2)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 176.022 52.578 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "98cd4ee8-701c-41b8-aca1-333f84908fa2")
+		(property "Reference" "R211"
+			(at 177.8 51.3079 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "47k"
+			(at 177.8 53.8479 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
+			(at 174.244 52.578 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 176.022 52.578 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 176.022 52.578 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "1c6e06c1-8470-4ced-b0f0-bc07110f79fe")
+		)
+		(pin "2"
+			(uuid "e73f12e6-9d7d-4fd0-9668-c491845f39b2")
+		)
+		(instances
+			(project "Drums"
+				(path "/8f1c9fae-ffff-4d18-abdc-f189175dddcd/62821759-a434-4d72-9992-4595001eb1cc"
+					(reference "R211")
+					(unit 1)
 				)
 			)
 		)

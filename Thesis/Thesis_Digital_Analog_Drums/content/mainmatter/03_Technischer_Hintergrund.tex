@@ -13,11 +13,127 @@
 \section{Digitale Steuerung analoger Schaltungen}
 \label{sec:digitale-steuerung}
 
+In analogen Schaltungen werden die Parameter hauptsächlich über Widerstandsänderungen von Potentiometern gesteuert.
+Dabei werden die Potentiometer für verschiedene Zwecke verwendet: 
+\begin{itemize}
+    \item Erzeugung einer variablen Spannung
+    \item Veränderung der Lade- und Entladezeit eines Kondensators
+    \item Veränderung der Filterfrequenz
+    \item Veränderung der Signalverstärkung
+\end{itemize}
+
+Es gibt mehrere Möglichkeiten einen Widerstand digital zu verändern.
+Zum einen gibt es Digitalpotentiometer ICs, die dies ermöglichen.
+Eine andere Möglichkeit ist es mit einem Transkonduktanzverstärker einen Spannungsgesteuerten Widerstand zu realisieren.
+Diese beiden Möglichkeiten werden in den folgenden Kapiteln beschrieben und überprüft, 
+ob diese für die beschriebenen Zwecke geeignet sind.
+
 \subsection{Digitalpotentiometer}
 \label{subsec:digitalpotentiometer}
 
+
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=0.65\textwidth]{images/DigPot.PNG}
+  \caption{Blockdiagramm eines Digitalpotentiometers}
+  \label{fig:blockdiagramm-dig_pot}
+\end{figure}
+
+Der Verweis auf Abbildung~\ref{fig:blockdiagramm-dig_pot} wird automatisch
+nummeriert. Die Bildunterschrift steht unter dem Bild.
+
+
+\begin{table}[htbp]
+    \centering
+    \small
+    \setlength{\tabcolsep}{4pt}
+    \renewcommand{\arraystretch}{1.3}
+
+    \begin{tabularx}{\textwidth}{
+        l
+        >{\raggedright\arraybackslash}X
+        c
+        >{\raggedright\arraybackslash}X
+        r
+    }
+        \toprule
+        \textbf{Bauteil} &
+        \textbf{Analoge Versorgung} &
+        \textbf{Auflösung} &
+        \textbf{$R_\mathrm{AB}$ in \unit{\kilo\ohm}} &
+        \textbf{Preis in \texteuro} \\
+        \midrule
+
+        MCP41010 \cite{mcp41010} &
+        \qtyrange{2.7}{5.5}{\volt} &
+        8 Bit &
+        10 &
+        1,52 \\
+
+        AD5160 \cite{ad5160} &
+        \qtyrange{2.7}{5.5}{\volt} &
+        8 Bit &
+        5, 10, 50, 100 &
+        1,66 \\
+
+        MCP41U83 \cite{mcp41u83} &
+        \qtyrange{2.7}{5.5}{\volt} &
+        10 Bit &
+        5, 10, 20, 50, 100 &
+        -- \\
+
+        \midrule
+
+        MCP41HV51 \cite{mcp41hvx1} &
+        $\pm 5$ bis $\pm 18\,\mathrm{V}$ &
+        8 Bit &
+        5, 10, 50, 100 &
+        1,64 \\
+
+        AD7376 \cite{ad7376} &
+        $\pm 10$ bis $\pm 15\,\mathrm{V}$ &
+        7 Bit &
+        10, 50, 100 &
+        10,50 \\
+
+        AD5292 \cite{ad5292} &
+        $\pm 9$ bis $\pm 16{,}5\,\mathrm{V}$ &
+        10 Bit &
+        20, 50, 100 &
+        6,11 \\
+
+        \bottomrule
+    \end{tabularx}
+
+    \vspace{2mm}
+    \begin{minipage}{\textwidth}
+        \footnotesize
+        Preisquelle: Mouser Electronics \cite{mouser_digipots},
+        Recherche vom 08.12.2026.
+        Stückpreise bei einer Abnahmemenge von zehn Stück
+        (AD5160: 25 Stück).
+        Bezugsvarianten: MCP41010, AD5160 und AD7376
+        mit \qty{10}{\kilo\ohm},
+        MCP41HV51 mit \qty{100}{\kilo\ohm}
+        und AD5292 mit \qty{50}{\kilo\ohm}.
+    \end{minipage}
+    \caption{Vergleich ausgewählter Digitalpotentiometer}
+    \label{tab:vergleich_digitalpotentiometer}
+\end{table}
+
 \subsection{Transkonduktanzverstärker}
 \label{subsec:transkonduktanzverstaerker}
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=0.65\textwidth]{images/VCR.PNG}
+  \caption{Spannungsgesteuerter Widerstand}
+  \label{fig:blockdiagramm-ota}
+\end{figure}
+
+Der Verweis auf Abbildung~\ref{fig:blockdiagramm-ota} wird automatisch
+nummeriert. Die Bildunterschrift steht unter dem Bild.
 
 \subsection{Vergleich und Auswahl der Steuerungsmethode}
 \label{subsec:methodenvergleich}

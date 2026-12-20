@@ -4745,6 +4745,12 @@
 		(uuid "24d9872d-64ea-45a2-a41a-59c3c0aff1a9")
 	)
 	(junction
+		(at 157.48 64.262)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "298edc4a-5920-4b74-8676-735569eb7aef")
+	)
+	(junction
 		(at 115.57 175.26)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -4965,12 +4971,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "a9a64ac4-2286-4df2-a068-08b5d1aade0b")
-	)
-	(junction
-		(at 245.11 88.9)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "ad867e81-5e26-4968-aa17-41b8a851e3eb")
 	)
 	(junction
 		(at 111.76 137.16)
@@ -5238,7 +5238,7 @@
 	)
 	(wire
 		(pts
-			(xy 157.48 110.49) (xy 157.48 97.79)
+			(xy 157.48 64.262) (xy 157.48 110.49)
 		)
 		(stroke
 			(width 0)
@@ -5788,16 +5788,6 @@
 	)
 	(wire
 		(pts
-			(xy 157.48 97.79) (xy 245.11 97.79)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "58f794e4-6305-4769-9650-5187a166e5bd")
-	)
-	(wire
-		(pts
 			(xy 224.79 144.018) (xy 236.22 144.018)
 		)
 		(stroke
@@ -5898,6 +5888,16 @@
 	)
 	(wire
 		(pts
+			(xy 157.48 64.262) (xy 165.1 64.262)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6995de41-7da8-460c-b1db-5a06be6729b0")
+	)
+	(wire
+		(pts
 			(xy 36.83 60.96) (xy 35.56 60.96)
 		)
 		(stroke
@@ -5988,7 +5988,7 @@
 	)
 	(wire
 		(pts
-			(xy 135.89 64.77) (xy 135.89 52.07)
+			(xy 135.89 64.262) (xy 135.89 52.07)
 		)
 		(stroke
 			(width 0)
@@ -6108,16 +6108,6 @@
 	)
 	(wire
 		(pts
-			(xy 245.11 97.79) (xy 245.11 88.9)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "84adf029-85b4-48c6-9863-e7ef9cdab780")
-	)
-	(wire
-		(pts
 			(xy 193.04 124.46) (xy 190.5 124.46)
 		)
 		(stroke
@@ -6228,7 +6218,7 @@
 	)
 	(wire
 		(pts
-			(xy 219.71 80.01) (xy 219.71 64.77)
+			(xy 219.71 80.01) (xy 219.71 64.262)
 		)
 		(stroke
 			(width 0)
@@ -6508,7 +6498,7 @@
 	)
 	(wire
 		(pts
-			(xy 151.13 64.77) (xy 219.71 64.77)
+			(xy 172.72 64.262) (xy 219.71 64.262)
 		)
 		(stroke
 			(width 0)
@@ -6688,7 +6678,7 @@
 	)
 	(wire
 		(pts
-			(xy 135.89 64.77) (xy 143.51 64.77)
+			(xy 135.89 64.262) (xy 157.48 64.262)
 		)
 		(stroke
 			(width 0)
@@ -12538,7 +12528,7 @@
 	)
 	(symbol
 		(lib_id "Diode:1N4148W")
-		(at 147.32 64.77 180)
+		(at 168.91 64.262 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -12549,7 +12539,7 @@
 		(fields_autoplaced yes)
 		(uuid "68458145-5b79-4ef2-a17b-dfd68cb58104")
 		(property "Reference" "D17"
-			(at 147.32 58.42 0)
+			(at 168.91 57.912 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12559,7 +12549,7 @@
 			)
 		)
 		(property "Value" "1N4148W"
-			(at 147.32 60.96 0)
+			(at 168.91 60.452 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12569,7 +12559,7 @@
 			)
 		)
 		(property "Footprint" "Diode_SMD:D_SOD-123"
-			(at 147.32 60.325 0)
+			(at 168.91 59.817 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12580,7 +12570,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.vishay.com/docs/85748/1n4148w.pdf"
-			(at 147.32 64.77 0)
+			(at 168.91 64.262 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12591,7 +12581,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 147.32 64.77 0)
+			(at 168.91 64.262 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
