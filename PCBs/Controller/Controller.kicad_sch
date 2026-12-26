@@ -9524,10 +9524,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "678cf866-f131-4b36-b1d3-cceb9c9cd715")
 		(property "Reference" "R207"
-			(at 106.172 38.354 90)
+			(at 105.918 39.37 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9536,8 +9535,8 @@
 				)
 			)
 		)
-		(property "Value" "47"
-			(at 106.172 40.894 90)
+		(property "Value" "33"
+			(at 106.172 37.084 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10075,10 +10074,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "6e51b367-31b9-4a09-8b5e-fc8b62a97584")
 		(property "Reference" "R203"
-			(at 200.152 38.354 90)
+			(at 200.152 39.116 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10087,8 +10085,8 @@
 				)
 			)
 		)
-		(property "Value" "47"
-			(at 200.152 40.894 90)
+		(property "Value" "33"
+			(at 200.152 37.084 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12015,7 +12013,7 @@
 		(fields_autoplaced yes)
 		(uuid "a5e623d7-5886-4b28-bf9a-b47e677f85f7")
 		(property "Reference" "R206"
-			(at 106.172 25.654 90)
+			(at 106.172 25.4 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12024,8 +12022,8 @@
 				)
 			)
 		)
-		(property "Value" "47"
-			(at 106.172 28.194 90)
+		(property "Value" "33"
+			(at 106.172 27.94 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12091,10 +12089,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "a6ea2356-531b-4673-91b1-77f4a6b0b37d")
 		(property "Reference" "R205"
-			(at 31.242 38.354 90)
+			(at 31.242 39.37 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12103,8 +12100,8 @@
 				)
 			)
 		)
-		(property "Value" "47"
-			(at 31.242 40.894 90)
+		(property "Value" "33"
+			(at 31.242 37.084 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13087,7 +13084,7 @@
 		(fields_autoplaced yes)
 		(uuid "c9bb1868-6188-4918-a073-869bb045dc50")
 		(property "Reference" "R204"
-			(at 31.242 25.654 90)
+			(at 31.242 25.4 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13096,8 +13093,8 @@
 				)
 			)
 		)
-		(property "Value" "47"
-			(at 31.242 28.194 90)
+		(property "Value" "33"
+			(at 31.242 27.94 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13245,7 +13242,7 @@
 		(fields_autoplaced yes)
 		(uuid "cb5c8a98-bb18-4123-abb7-1daff27c37dc")
 		(property "Reference" "R202"
-			(at 200.152 25.654 90)
+			(at 200.152 25.4 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13254,8 +13251,8 @@
 				)
 			)
 		)
-		(property "Value" "47"
-			(at 200.152 28.194 90)
+		(property "Value" "33"
+			(at 200.152 27.94 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects

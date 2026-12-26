@@ -23,14 +23,15 @@ Dabei werden die Potentiometer für verschiedene Zwecke verwendet:
 \end{itemize}
 
 Es gibt mehrere Möglichkeiten einen Widerstand digital zu verändern.
-Zum einen gibt es Digitalpotentiometer ICs, die dies ermöglichen.
+Zum einen gibt es Digitalpotentiometer ICs, die dies ermöglichen. 
+Diese lassen sich über eine digitale Schnittstelle wie SPI ansteuern.
 Eine andere Möglichkeit ist es mit einem Transkonduktanzverstärker einen Spannungsgesteuerten Widerstand zu realisieren.
+Die Steuerspannung wird dabei über einen DAC gesteuert.
 Diese beiden Möglichkeiten werden in den folgenden Kapiteln beschrieben und überprüft, 
 ob diese für die beschriebenen Zwecke geeignet sind.
 
 \subsection{Digitalpotentiometer}
 \label{subsec:digitalpotentiometer}
-
 
 
 \begin{figure}[htbp]
@@ -50,8 +51,7 @@ nummeriert. Die Bildunterschrift steht unter dem Bild.
     \setlength{\tabcolsep}{4pt}
     \renewcommand{\arraystretch}{1.3}
 
-    \begin{tabularx}{\textwidth}{
-        l
+    \begin{tabularx}{\textwidth}{l
         >{\raggedright\arraybackslash}X
         c
         >{\raggedright\arraybackslash}X
@@ -59,7 +59,7 @@ nummeriert. Die Bildunterschrift steht unter dem Bild.
     }
         \toprule
         \textbf{Bauteil} &
-        \textbf{Analoge Versorgung} &
+        \textbf{Versorgungsspannung} &
         \textbf{Auflösung} &
         \textbf{$R_\mathrm{AB}$ in \unit{\kilo\ohm}} &
         \textbf{Preis in \texteuro} \\
@@ -125,6 +125,35 @@ nummeriert. Die Bildunterschrift steht unter dem Bild.
 \subsection{Transkonduktanzverstärker}
 \label{subsec:transkonduktanzverstaerker}
 
+Das Schaltsymbol des Transkonduktanzverstärker ist in der Beispielschaltung in 
+Abbildung~\ref{fig:blockdiagramm-ota} zu erkennen.
+Der Transkonduktanzverstärker verfügt wie ein Operationsverstärker über einen differenziellen Spannungseingang,
+jedoch über einen Stromausgang, statt eines Spannungsausganges.
+Die Verstärkung wird nicht über eine Gegenkopplung eingestellt, sondern über einen Steuerstrom,
+der die Transkonduktanz $g_m$ steuert.
+Der Ausgangsstrom errechnet sich wie folgt:
+
+\begin{equation}
+    I_\mathrm{OUT} = g_m \cdot \left(V_+ - V_-\right)
+    \label{eq:ota_ausgangsstrom}
+\end{equation}
+
+Die differenzielle Eingangsspannung sollte kleiner als $\qty{40}{\milli\volt}$, 
+damit die Signalverzerrung möglichst gering bleibt. 
+Diese steigt mit zunehmender Eingangsspannung an und ist bei $\qty{40}{\milli\volt}$ ungefähr bei $\qty{1}{\percent}$.
+
+Die Transkonduktanz $g_m$ lässt sich folgendermaßen berechnen:
+
+\begin{equation}
+    g_m = \frac{I_\mathrm{ABC} \cdot q}{2kT}
+    = \frac{I_\mathrm{ABC}}{2U_T}
+    \approx 19{,}2\,\mathrm{V}^{-1} \cdot I_\mathrm{ABC}
+    \label{eq:ota_transkonduktanz}
+\end{equation}
+Diese hängt von der Temperaturspannung $U_T$ ab, die Raumtemperatur ca. $\qty{26}{\milli\volt}$ beträgt.
+Der Steuerstrom $I_\mathrm{ABC}$ sollte maximal $\qty{1}{\milli\ampere}$ betragen.
+
+Im Datenblatt ist folgende Schaltung für einen Spannungsgesteuerten Widerstand:
 \begin{figure}[htbp]
   \centering
   \includegraphics[width=0.65\textwidth]{images/VCR.PNG}
@@ -132,8 +161,38 @@ nummeriert. Die Bildunterschrift steht unter dem Bild.
   \label{fig:blockdiagramm-ota}
 \end{figure}
 
-Der Verweis auf Abbildung~\ref{fig:blockdiagramm-ota} wird automatisch
-nummeriert. Die Bildunterschrift steht unter dem Bild.
+Der Widerstandsteiler aus $R$ und $R_A$ ist dafür da, dass die Eingangsspannung in dem Bereich liegt, 
+in dem der Transkonduktanzverstärker annähernd linear arbeitet.
+Der Widerstand am Pluseingang ist dafür da, dass die Eingangsbiasströme annähernd gleich sind und
+so Offsetfehler minimiert werden.
+Der Darlingtontransitor wird als Buffer verwendet, damit der Stromausgang nicht belastet wird.
+Dies ist nicht ganz ideal, da zwischen Basis und Emitter
+ungefähr $\qty{1.4}{\volt}$ abfallen und das eine Offsetspannung erzeugt.
+In der Praxis wird daher dort häufig ein Buffer aus einem Operationsverstärker verwendet.
+Der Kondensator vor $V_O$ ist dafür da diese Gleichspannung zu blockieren.
+Wenn Gleichspannung über dem steuerbaren Widerstand abfallen soll, muss der Kondensator entfernt werden.
+
+Hier wird der Steuerstrom $I_\mathrm{ABC}$ über einen Widerstand mit einer Spannung $V_C$ erzeugt.
+Die Biasspannung am Inputpin für $I_\mathrm{ABC}$ ist zwei Diodenspannungen über negativen Versorgungsspannung.
+
+\begin{equation}
+    V_\mathrm{BIAS} \approx 2V_\mathrm{BE} + V_-
+\end{equation}
+
+Mit dem Ohm'schen Gesetz lässt sich folgende Gleichung für $I_\mathrm{ABC}$ aufstellen.
+Für eine Versorgungsspannung von $\pm 12\,\mathrm{V}$, $R_C = \qty{30}{\kilo\ohm}$
+und unter der Annahme $V_\mathrm{BE} \approx 0{,}7\,\mathrm{V}$
+ergibt sich:
+
+\begin{equation}
+    I_\mathrm{ABC} = \frac{V_C - V_\mathrm{BIAS}}{R_C}
+    \approx \frac{V_C - V_- - 2V_\mathrm{BE}}{R_C}
+    \approx \frac{V_C + 10{,}6\,\mathrm{V}}{\qty{30}{\kilo\ohm}}
+\end{equation}
+Es muss eine Steuerspannung $V_C$ von \qty{-10.6}{\volt} erzeugt werden,
+damit der Steuerstrom bis auf null geht.
+
+
 
 \subsection{Vergleich und Auswahl der Steuerungsmethode}
 \label{subsec:methodenvergleich}

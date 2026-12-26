@@ -5920,7 +5920,7 @@
 		(fields_autoplaced yes)
 		(uuid "7d31cd5f-2ffa-4522-b31d-fc0c510e1af2")
 		(property "Reference" "C34"
-			(at 222.758 74.2949 0)
+			(at 222.25 74.2949 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5930,8 +5930,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10u"
-			(at 222.758 76.8349 0)
+		(property "Value" "47u"
+			(at 222.25 76.8349 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8169,7 +8169,7 @@
 		(fields_autoplaced yes)
 		(uuid "e2dade34-50e0-4609-abf1-6b13cc377e78")
 		(property "Reference" "C30"
-			(at 229.108 31.3689 0)
+			(at 228.6 31.3689 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8179,8 +8179,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "47u"
-			(at 229.108 33.9089 0)
+		(property "Value" "10u"
+			(at 228.6 33.9089 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects

@@ -40,7 +40,41 @@ In der Abbildung~\ref{fig:platinen-gerendert} sind gerenderte Bilder von KiCad z
 \section{Entwurf der Steuerungsplatine}
 \label{sec:steuerungsplatine}
 
-Die Platine besteht aus insgesamt vier Kupferlagen. Die Kupferlagen wie folgt aufgeteilt:
+Es wurde sich für eine Platine aus insgesamt vier Kupferlagen entschieden. 
+Die Kupferlagen wurden wie folgt aufgeteilt:
+
+\begin{table}[htbp]
+    \centering
+    \small
+    \begin{tabularx}{\textwidth}{l l X}
+        \toprule
+        \textbf{Lage} & \textbf{Bezeichnung} & \textbf{Funktion} \\
+        \midrule
+        L1 & \texttt{F.Cu} &
+        Signalführung der digitalen Steuer- und
+        Kommunikationsleitungen, insbesondere der SPI-Signale.
+        Freie Bereiche werden mit Masseflächen aufgefüllt. \\
+
+        L2 & \texttt{In1.Cu} &
+        Zusammenhängende Massefläche zur
+        Bereitstellung niederimpedanter Rückstrompfade.\\
+
+        L3 & \texttt{In2.Cu} &
+        Verteilung der Versorgungsspannungen über getrennte
+        Kupferflächen für $+3{,}3\,\mathrm{V}$,
+        $+5\,\mathrm{V}$, $+5\,\mathrm{V_A}$
+        sowie $\pm 12\,\mathrm{V}$. \\
+
+        L4 & \texttt{B.Cu} &
+        Ergänzende Signalführung. Freie Bereiche werden mit
+        Masseflächen aufgefüllt \\
+        \bottomrule
+    \end{tabularx}
+    \caption{Lagenaufbau der Steuerungsplatine}
+    \label{tab:lagen_steuerung}
+\end{table}
+
+In den nächsten zwei Bildern sind die Leiterbahnen und Versorgungsflächen auf den unterschiedlichen Lagen dargestellt.
 
 \begin{figure}[htbp]
   \centering
@@ -60,40 +94,10 @@ Die Platine besteht aus insgesamt vier Kupferlagen. Die Kupferlagen wie folgt au
   \label{fig:kupferlagen-steuerungsplatine}
 \end{figure}
 
-\begin{table}[htbp]
-    \centering
-    \small
-    \begin{tabularx}{\textwidth}{l l X}
-        \toprule
-        \textbf{Lage} & \textbf{Bezeichnung} & \textbf{Funktion} \\
-        \midrule
-        L1 & \texttt{F.Cu} &
-        Signalführung der digitalen Steuer- und
-        Kommunikationsleitungen, insbesondere der SPI-Signale.
-        Freie Bereiche werden als Masseflächen ausgeführt. \\
-
-        L2 & \texttt{In1.Cu} &
-        Weitgehend zusammenhängende Massefläche zur
-        Bereitstellung niederimpedanter Rückstrompfade.
-        Im Netzspannungsbereich ist die Kupferfläche ausgespart. \\
-
-        L3 & \texttt{In2.Cu} &
-        Verteilung der Versorgungsspannungen über getrennte
-        Kupferflächen für $+3{,}3\,\mathrm{V}$,
-        $+5\,\mathrm{V}$, $+5\,\mathrm{V_A}$
-        sowie $\pm 12\,\mathrm{V}$. \\
-
-        L4 & \texttt{B.Cu} &
-        Ergänzende Signalführung und Verbindungen der
-        Versorgungsschaltungen. Freie Bereiche werden als
-        Masseflächen ausgeführt, wobei der Netzspannungsbereich
-        entsprechend ausgespart bleibt. \\
-        \bottomrule
-    \end{tabularx}
-    \caption{Lagenaufbau der Steuerungsplatine}
-    \label{tab:lagen_steuerung}
-\end{table}
-
+Zu sehen ist, dass die meisten Signale auf L1 verbunden werden konnten. 
+Die Massefläche in Grün ist komplett durchgehend.
+Die restlichen Signale wurden auf L4 verlegt, dass die Massefläche noch möglichst intakt bleibt.
+Auf L3 sind Versorgungsflächen für alle Spannungen. 
 
 \section{Entwurf der Klangerzeugerplatine}
 \label{sec:klangerzeugerplatine}

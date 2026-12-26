@@ -1,9 +1,73 @@
 \chapter{Schaltplanentwurf}
 \label{chap:schaltplanentwurf}
 
+Alle Schaltpläne sind komplett hinten im Anhang zu finden. 
+Hier werden wichtige Ausschnitte gezeigt und erklärt.
 
-\section{Stromversorgung}
-\label{sec:schaltplan-stromversorgung}
+\section{Spannungsversorgung}
+\label{sec:schaltplan-spannungsversorgung}
+
+Die $\qty{+-12}{\volt}$ Versorgungsspannung kommt zum Testen von der Ctag Versorgungsspannungsplatine \cite{ctag_psu30w}.
+Später, wenn die Platine sicher in einem Gehäuse verbaut ist, kann der 230V DC-DC-Konverter angeschlossen werden.
+Die Idee ist es eine Kaltgerätebuchse mit austauschbarer Sicherung und Schalter zu verwenden. 
+
+Die Spannungsversorgung für den RP2350 und den Esp32 wird über einen $\qty{3.3}{\volt}$ DC-DC Konverter realisiert.
+Dieser benötigt einen Eingangsfilter, damit die Störungen des Schaltnetzteils nicht zurück auf die $\qty{12}{\volt}$
+Versorgung gelangen. Im Datenblatt wird dafür ein PI Filter mit $\qty{10}{\micro\farad}$ und $\qty{100}{\micro\henry}$
+empfohlen \cite[S.~7]{recom_r78k}. 
+Alternativ kann ein RC Tiefpassfilter bestückt werden, der inspiriert nach dem ctag TBD Modul ist \cite{ctag_tbd}.
+
+Der $\qty{5}{\volt}$ LDO mcp1781 für die Versorgungsspannung der DACs benötigt laut Datenblatt 
+Ein- und Ausgangsseitig einen $\qty{3.3}{\micro\farad}$ Keramikkondensator, um stabil zu laufen \cite[S.~2]{mcp1781}.
+Es wurde ein weiterer $\qty{10}{\micro\farad}$ Elektrolytkondensator hinzugefügt, 
+um den Transitentenverlauf zu verbessern.
+
+Bei dem az1117c $\qty{5}{\volt}$ LDO für die Triggersignale wird Ein- und Ausgangsseitig mindestens ein $\qty{10}{\micro\farad}$
+Elektrolytkondensator empfohlen \cite[S.~3]{az1117c}. 
+Für den Ausgangskondensator wurde stattdessen $\qty{47}{\micro\farad}$ verwendet, 
+damit die Spannung bei kurzzeitigen Laständerungen stabiler bleibt. Dies ist sinnvoll, 
+da über die Triggersignale bei den Klangerzeugern sehr schnell ein Kondensator aufgeladen werden muss.
+Die $\qty{100}{\nano\farad}$ Keramikkondensator sind förderlich um hochfrequenten Störungen zu minimieren. 
+
+\section{DAC Ansteuerung}
+\label{sec:schaltplan-DACAnsteuerung}
+
+Die DACs wurden mit den im Datenblatt beschriebenen Stützkondensatoren ausgestattet \cite[S.~49]{dac8568}.
+Diese werden über SPI von dem RP2350 angesteuert, der mit $\qty{3.3}{\volt}$ läuft, 
+was als Signalpegel nicht ideal ist für den DAC.
+Laut dem Datenblatt des DAC8568 \cite[S.~7]{dac8568} ergibt sich die minimale
+Eingangsspannung zur Erkennung eines logischen
+HIGH-Pegels nach Gleichung~\ref{eq:dac_high_pegel}.
+
+\begin{equation}
+    V_\mathrm{INH,min}
+    = 0{,}625 \cdot AV_\mathrm{DD}
+    = 0{,}625 \cdot \qty{5}{\volt}
+    = \qty{3.125}{\volt}
+    \label{eq:dac_high_pegel}
+\end{equation}
+
+Zu den digitalen $\qty{3.3}{\volt}$ Signalen vom RP2350 ergibt sich damit eine sehr geringe
+Fehlertoleranz von $\qty{175}{\milli\volt}$.
+
+Um eine schnelle und fehlerfreie Signalübertragung zu gewährleisten, 
+wurde sich für den 74hct245 Bus-Transceiver entschieden, der den Pegel auf $\qty{5}{\volt}$ anhebt.
+Diese erkennen Signale ab $\qty{2}{\volt}$ als logisch HIGH \cite[S.~9]{74hct245}.
+
+Der Bus-Transceiver hat einen Output Enable Pin, der mit einem Pull-up versehen wurde,
+dass zu Beginn alle Inputs und Outputs in einem Hochohmigen Zustand sind. 
+Die Outputs, die zu den DAC SYNC, LDAC und CLR gehen, sind mit einem Pull-up versehen, 
+damit die Pins eine definierte Spannung haben und nicht zufällig die DAC Ausgänge gesetzt werden.
+Die Pull-ups sind an der analogen und nicht an der digitalen $\qty{5}{\volt}$ Spannung angeschlossen. 
+Dadurch wird verhindert, dass die Inputs von dem DAC eine höhere Spannung abbekommen als die Versorgungsspannung,
+wenn die beiden Spannungsquellen unterschiedlich schnell hochfahren. Dies könnte die Inputs beschädigen.
+Dies hat jedoch den Nachteil, dass Störungen auf die analoge Versorgung gelangen. 
+Um dies größtenteils zu minimieren, wurden hochohmige Pull-up-Widerstände von $\qty{100}{\kilo\ohm}$ verwendet.
+
+Bei den schnellen Signalen wie SCK und MOSI von der SPI-Schnittstelle wurden $\qty{33}{\ohm}$ Serienwiderstände hinzugefügt,
+um die Signalqualität zu verbessern. Dadurch werden Signalreflexionen minimiert und 
+das Übersprechen auf benachbarte Leiterbahnen reduziert.
+
 
 \section{Kick-Drum}
 \label{sec:kick}
@@ -13,6 +77,9 @@
 
 \section{Hi-Hat}
 \label{sec:hihat}
+
+\section{Audio Mixer}
+\label{sec:audioMixer}
 
 \section{KI-basierte Validierung und Erfahrungen}
 \label{sec:ki-schaltplanvalidierung}
